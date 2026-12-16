@@ -1,0 +1,4 @@
+# 仓库里的文本文件统一用 LF。
+# 不声明时，Windows 上 core.autocrlf=true 会让 LF 文件一直显示为已修改。
+* text=auto eol=lf
+*.png binary

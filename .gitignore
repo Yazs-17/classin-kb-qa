@@ -5,3 +5,12 @@ data/logs/
 data/.cache/
 .env
 .DS_Store
+
+# 本地构建、安装日志
+*.log
+
+# 本地临时脚本与中间产物
+.kiro-run/
+
+# 人工抽检过程文件（样本与个人记录），需要留档时手动 git add -f
+data/eval/annotation/spotcheck-sample.json
