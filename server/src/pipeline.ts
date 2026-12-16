@@ -1,5 +1,6 @@
 import { randomUUID } from "node:crypto";
 import { extractiveGenerate, llmGenerate } from "./generate.ts";
+import { fuseGraph, type GraphIndex } from "./graph.ts";
 import type { Judge } from "./judge.ts";
 import { judgeAnswer, judgePassages, judgeSentences, judgeSupport, routeQuery, type RouteLabel } from "./judgeStages.ts";
 import type { LlmConfig } from "./llm.ts";
@@ -30,6 +31,8 @@ export interface PipelineFeatures {
   generator: "auto" | "extractive" | "llm" | "judge";
   /** 生成后：Jev 判断每句是否被引用原文支持、整体是否答到点上 */
   supportJudge: boolean;
+  /** LightRAG 式图检索：实体 / 关系召回的 chunk 作为第三路排名参与 RRF 融合 */
+  graph: boolean;
 }
 
 export const DEFAULT_FEATURES: PipelineFeatures = {
@@ -39,6 +42,7 @@ export const DEFAULT_FEATURES: PipelineFeatures = {
   sag2: false,
   generator: "auto",
   supportJudge: false,
+  graph: false,
 };
 
 export interface PipelineConfig {
@@ -72,6 +76,7 @@ export function parseFeatures(spec: string | undefined, base = DEFAULT_FEATURES)
     else if (raw === "support") f.supportJudge = true;
     else if (raw === "sag2") f.sag2 = true;
     else if (raw === "novector") f.vector = false;
+    else if (raw === "graph") f.graph = true;
     else if (raw.startsWith("gen:")) f.generator = raw.slice(4) as PipelineFeatures["generator"];
     else throw new Error(`未知的方案开关：${raw}`);
   }
@@ -142,7 +147,7 @@ export async function ask(
   llm: LlmConfig | null,
   cfg: PipelineConfig,
   query: string,
-  opts: { category?: Category | null; judge?: Judge | null } = {},
+  opts: { category?: Category | null; judge?: Judge | null; graph?: GraphIndex | null } = {},
 ): Promise<AskResult> {
   const t0 = Date.now();
   const f = cfg.features;
@@ -226,10 +231,29 @@ export async function ask(
     if (!kept.length) return refuse("passage_gate", judged);
     retrieved = kept.sort((a, b) => (b.judgeP ?? 0) - (a.judgeP ?? 0) || b.fused - a.fused).slice(0, cfg.topK);
   } else {
+    const graph = f.graph && opts.graph?.ready ? opts.graph : null;
+    let graphQuery: Awaited<ReturnType<GraphIndex["query"]>> | null = null;
     const search = async (cat: Category | null) => {
       const t = Date.now();
-      const hits = await index.search(query, { k: cfg.topK, category: cat, useVector: f.vector });
-      trace.push({ name: "retrieve", ms: Date.now() - t, detail: { vector: f.vector && index.vectorEnabled, category: cat ?? "全部", hits: hits.map(hitInfo) } });
+      let hits: RetrievedChunk[];
+      if (graph) {
+        // 图检索的关键词只抽一次，放开类别重查时复用
+        if (!graphQuery) {
+          graphQuery = await model(() => graph.query(query));
+          cost.llmCalls += 1;
+          cost.llmInputChars += graphQuery.inputChars;
+          trace.push({
+            name: "graph.query",
+            ms: graphQuery.ms,
+            detail: { keywords: graphQuery.keywords, entities: graphQuery.entities, relations: graphQuery.relations, ranked: graphQuery.ranked.slice(0, 10) },
+          });
+        }
+        const all = await index.scoreAll(query, { category: cat, useVector: f.vector });
+        hits = fuseGraph(all, graphQuery.ranked, cfg.topK);
+      } else {
+        hits = await index.search(query, { k: cfg.topK, category: cat, useVector: f.vector });
+      }
+      trace.push({ name: "retrieve", ms: Date.now() - t, detail: { vector: f.vector && index.vectorEnabled, graph: !!graph, category: cat ?? "全部", hits: hits.map(hitInfo) } });
       const maxCoverage = Math.max(0, ...hits.map((r) => r.coverage));
       const maxVector = Math.max(-1, ...hits.map((r) => r.vector ?? -1));
       const pass = maxCoverage >= cfg.minCoverage || (f.vector && index.vectorEnabled && maxVector >= cfg.minVector);

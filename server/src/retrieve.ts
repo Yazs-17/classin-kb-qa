@@ -103,6 +103,14 @@ export class KnowledgeIndex {
 	/** 混合检索：BM25 + 向量（可选），用 RRF 融合排序；同时计算关键词覆盖率供拒答门控使用 */
 	async search(query: string, opts: SearchOptions = {}): Promise<RetrievedChunk[]> {
 		const k = opts.k ?? 5;
+		return (await this.scoreAll(query, opts))
+			.filter((s) => s.fused > 0)
+			.sort((a, b) => b.fused - a.fused)
+			.slice(0, k);
+	}
+
+	/** 给所有候选 chunk 打分（不截断、不过滤），供图检索等再融合一路排名 */
+	async scoreAll(query: string, opts: SearchOptions = {}): Promise<RetrievedChunk[]> {
 		const qt = tokenizeQuery(query);
 		const candidates = this.chunks
 			.map((chunk, i) => ({ chunk, i }))
@@ -128,10 +136,6 @@ export class KnowledgeIndex {
 		};
 		rrf("bm25");
 		if (qVec) rrf("vector");
-
-		return scored
-			.filter((s) => s.fused > 0)
-			.sort((a, b) => b.fused - a.fused)
-			.slice(0, k);
+		return scored;
 	}
 }
