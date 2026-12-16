@@ -10,6 +10,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { DiskCache } from "../src/cache.ts";
+import { GraphIndex } from "../src/graph.ts";
 import { loadJudge } from "../src/judge.ts";
 import { loadLlmConfig } from "../src/llm.ts";
 import { ask, loadPipelineConfig, parseFeatures, type PipelineConfig } from "../src/pipeline.ts";
@@ -35,6 +36,7 @@ export const VARIANTS: Variant[] = [
   { id: "J3", name: "J2 + Jev 生成后校验", idea: "再判断每句是否被原文支持、整体是否答到点上", features: "passage,gen:llm,support", needs: ["embed", "llm", "judge"] },
   { id: "J4", name: "J3 + Jev 检索前路由", idea: "完整方案：检索前分类，无关问题不检索", features: "route,passage,gen:llm,support", needs: ["embed", "llm", "judge"] },
   { id: "S1", name: "SAG2 多轮检索 + LLM + Jev 校验", idea: "不用向量：BM25 + Jev 多轮扩展，面向多跳问题", features: "sag2,novector,gen:llm,support", needs: ["llm", "judge"] },
+  { id: "G1", name: "B2 + LightRAG 式图检索", idea: "实体/关系图召回作为第三路参与 RRF，面向多跳与全局问题；只改检索，生成和校验同 B2", features: "graph,gen:llm", needs: ["embed", "llm"] },
 ];
 
 export interface BenchRow {
@@ -238,6 +240,21 @@ async function main() {
 
   const have = { embed: stats.vector, llm: !!llm, judge: !!judge };
   const variants = VARIANTS.filter((v) => !only || only.includes(v.id));
+
+  // 图索引只在有方案用到时构建；抽取结果走同一个模型调用缓存
+  let graph: GraphIndex | null = null;
+  if (llm && variants.some((v) => v.features.split(",").includes("graph"))) {
+    const t = Date.now();
+    graph = new GraphIndex(llm, cache);
+    const gs = await graph.build(index.chunks);
+    cache.flush();
+    console.log(`图索引：${gs.chunks} 个 chunk，抽取失败 ${gs.failed}，实体 ${gs.entities}，关系 ${gs.relations}，LLM 调用 ${gs.llmCalls} 次，抽取耗时 ${(gs.llmMs / 1000).toFixed(1)}s（本次 ${((Date.now() - t) / 1000).toFixed(1)}s）`);
+    writeFileSync(join(BENCH_DIR, "graph.json"), JSON.stringify({
+      stats: gs,
+      entities: [...graph.entities.values()],
+      relations: [...graph.relations.values()],
+    }, null, 2));
+  }
   const results: { v: Variant; rows: BenchRow[] }[] = [];
   mkdirSync(BENCH_DIR, { recursive: true });
 
@@ -251,7 +268,7 @@ async function main() {
     const rows: BenchRow[] = [];
     const t = Date.now();
     for (const g of golden) {
-      const r = await ask(index, llm, cfg, g.question, { judge });
+      const r = await ask(index, llm, cfg, g.question, { judge, graph });
       const row = toRow(g, r);
       rows.push(row);
       cache.flush();
@@ -271,6 +288,7 @@ async function main() {
     生成模型: llm ? `${llm.chatModel}（${llm.baseUrl}）` : "未配置",
     向量模型: llm?.embedModel ?? "未配置",
     判断模型: judge?.name ?? "未配置",
+    图索引: graph ? `实体 ${graph.stats.entities}，关系 ${graph.stats.relations}；建索引 LLM 调用 ${graph.stats.llmCalls} 次、${(graph.stats.llmMs / 1000).toFixed(1)}s、输入 ${graph.stats.llmInputChars} 字；抽取失败 ${graph.stats.failed}` : "未构建",
     评测题数: String(golden.length),
     阈值: `poolK=${base.poolK} τ段落=${base.tauPassage} τ抽取=${base.tauExtract} τ支持=${base.tauSupport} τ答题=${base.tauAnswer} τ无关=${base.tauRouteOut} τ类别=${base.tauRouteCat}`,
   };

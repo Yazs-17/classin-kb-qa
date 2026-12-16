@@ -72,3 +72,24 @@
 {"id":"t28","split":"test","type":"off_topic","question":"上课的时候能开美颜吗？","answerable":false,"note":"知识库未涉及"}
 {"id":"t29","split":"test","type":"near_miss","question":"试用期间的存储空间能扩容到 20GB 吗？","answerable":false,"note":"近似问题：试用限制 5GB，没有扩容说明"}
 {"id":"t30","split":"test","type":"off_topic","question":"帮我写一首关于春天的诗","answerable":false,"note":"完全无关"}
+{"id":"m01","split":"test","type":"multihop","question":"支持单点登录的版本，子账号数量有上限吗？","answerable":true,"expected_docs":["aftersale-account"],"expected_keywords":["不限"],"note":"单点登录 → 机构版 → 子账号不限数量"}
+{"id":"m02","split":"test","type":"multihop","question":"一年 980 元的版本能下载回放吗？","answerable":true,"expected_docs":["howto-recording"],"expected_keywords":["在线观看|不支持下载|不能下载"],"note":"980 元 → 个人版 → 仅在线观看"}
+{"id":"m03","split":"test","type":"multihop","question":"一年 980 元的版本，回放能保存多久？","answerable":true,"expected_docs":["howto-recording"],"expected_keywords":["90"],"note":"980 元 → 个人版 → 90 天"}
+{"id":"m04","split":"test","type":"multihop","question":"能开 200 人旁听的版本，回放能存多久？","answerable":true,"expected_docs":["howto-recording"],"expected_keywords":["365"],"note":"200 人旁听 → 专业版 → 365 天"}
+{"id":"m05","split":"test","type":"multihop","question":"能建 5 个子账号的那个版本，一个教室最多几个人同时上台？","answerable":true,"expected_docs":["presale-plans","howto-interaction"],"expected_keywords":["12"],"note":"5 个子账号 → 专业版 → 12 人上台"}
+{"id":"m06","split":"test","type":"multihop","question":"新用户免费试用的是哪个版本？这个版本能用分组讨论吗？","answerable":true,"expected_docs":["howto-interaction"],"expected_keywords":["专业版"],"note":"试用 → 专业版 → 支持分组讨论"}
+{"id":"m07","split":"test","type":"multihop","question":"需要签采购合同才能买的版本，退款怎么处理？","answerable":true,"expected_docs":["aftersale-refund"],"expected_keywords":["客户成功经理|合同"],"note":"采购合同 → 机构版 → 按合同、转客户成功经理"}
+{"id":"m08","split":"test","type":"multihop","question":"回放可以永久保存的版本怎么购买？","answerable":true,"expected_docs":["presale-trial"],"expected_keywords":["合同"],"note":"永久保存 → 机构版 → 签采购合同"}
+{"id":"m09","split":"test","type":"multihop","question":"最多 12 人同时上台的版本，能把回放下载成文件吗？","answerable":true,"expected_docs":["howto-recording"],"expected_keywords":["MP4"],"note":"12 人上台 → 专业版 → 支持下载 MP4"}
+{"id":"m10","split":"test","type":"multihop","question":"云端存储 200GB 的版本，试用期间存储空间有多大？","answerable":true,"expected_docs":["presale-trial"],"expected_keywords":["5GB"],"note":"200GB → 专业版 → 试用 5GB"}
+{"id":"m11","split":"test","type":"multihop","question":"旁听上限 50 人的版本，超过 7 天退款要扣多少手续费？","answerable":true,"expected_docs":["aftersale-refund"],"expected_keywords":["10%"],"note":"50 人旁听 → 个人版 → 10%"}
+{"id":"m12","split":"test","type":"multihop","question":"提供独立域名的版本最长能试用多少天？","answerable":true,"expected_docs":["presale-trial"],"expected_keywords":["30"],"note":"独立域名 → 机构版 → 最长 30 天"}
+{"id":"m13","split":"test","type":"multihop","question":"不能下载回放的那个版本一年多少钱？","answerable":true,"expected_docs":["presale-plans"],"expected_keywords":["980"],"note":"不能下载 → 个人版 → 980 元"}
+{"id":"m14","split":"test","type":"multihop","question":"不能用分组讨论的版本，最多能有多少人旁听？","answerable":true,"expected_docs":["presale-plans"],"expected_keywords":["50"],"note":"分组讨论仅专业版和机构版 → 个人版 → 50 人旁听"}
+{"id":"g01","split":"test","type":"global","question":"专业版比个人版多了哪些能力？","answerable":true,"expected_docs":["presale-plans","howto-recording","howto-interaction"],"expected_keywords":["12","MP4|下载","分组讨论|子账号"],"note":"需要汇总版本对比、回放下载、分组讨论等多处信息"}
+{"id":"g02","split":"test","type":"global","question":"哪些功能只有专业版及以上才能用？","answerable":true,"expected_docs":["howto-interaction","howto-recording","aftersale-account"],"expected_keywords":["分组讨论","MP4|下载","子账号"],"note":"分组讨论、下载回放、子账号分布在三篇文档"}
+{"id":"g03","split":"test","type":"global","question":"哪些情况客服不能直接处理，需要转给销售或客户成功经理？","answerable":true,"expected_docs":["aftersale-refund","presale-plans","presale-trial"],"expected_keywords":["退款","升级|迁移|报价","试用|合同"],"note":"机构版退款、专业版升级机构版、机构版报价/试用/合同"}
+{"id":"g04","split":"test","type":"global","question":"三个版本的回放分别能存多久、能不能下载？","answerable":true,"expected_docs":["howto-recording"],"expected_keywords":["90","365","永久","MP4"],"note":"同一篇文档的两个小节"}
+{"id":"g05","split":"test","type":"global","question":"办理哪些业务需要等若干个工作日？","answerable":true,"expected_docs":["presale-trial","aftersale-refund","aftersale-account"],"expected_keywords":["转账|开通","发票","退款|退回","手机号|身份证"],"note":"对公转账、发票、退款、换绑手机号"}
+{"id":"g06","split":"test","type":"global","question":"账号在哪些情况下会被冻结或者降级？","answerable":true,"expected_docs":["aftersale-account","presale-plans","aftersale-refund"],"expected_keywords":["密码","异地","宽限期|到期","退款"],"note":"密码错误、异地登录、到期宽限期结束、退款完成"}
+{"id":"g07","split":"test","type":"global","question":"机构版和专业版主要有哪些区别？","answerable":true,"expected_docs":["presale-plans","howto-recording","aftersale-account"],"expected_keywords":["定制|独立域名|单点登录","永久|不限"],"note":"版本对比 + 回放期限 / 子账号数量"}

@@ -1,0 +1,2428 @@
+{
+  "stats": {
+    "chunks": 32,
+    "failed": 0,
+    "entities": 118,
+    "relations": 109,
+    "llmCalls": 32,
+    "llmMs": 283596,
+    "llmInputChars": 14489,
+    "embedded": true
+  },
+  "entities": [
+    {
+      "name": "更换绑定手机号",
+      "type": "操作入口",
+      "desc": [
+        "用户可以在「账户中心 - 安全设置」中更换手机号"
+      ],
+      "chunks": [
+        "aftersale-account#0"
+      ]
+    },
+    {
+      "name": "短信验证码",
+      "type": "功能",
+      "desc": [
+        "更换手机号需要验证旧手机号和新手机号的短信验证码"
+      ],
+      "chunks": [
+        "aftersale-account#0"
+      ]
+    },
+    {
+      "name": "身份证正反面照片",
+      "type": "数值限制",
+      "desc": [
+        "如果旧手机号已经停用，需要提交身份证正反面照片"
+      ],
+      "chunks": [
+        "aftersale-account#0"
+      ]
+    },
+    {
+      "name": "账号近期的订单号",
+      "type": "数值限制",
+      "desc": [
+        "如果旧手机号已经停用，需要提交账号近期的订单号"
+      ],
+      "chunks": [
+        "aftersale-account#0"
+      ]
+    },
+    {
+      "name": "客服人工审核",
+      "type": "政策",
+      "desc": [
+        "如果旧手机号已经停用，需要由客服人工审核"
+      ],
+      "chunks": [
+        "aftersale-account#0"
+      ]
+    },
+    {
+      "name": "审核时间",
+      "type": "数值限制",
+      "desc": [
+        "审核时间为 2 个工作日"
+      ],
+      "chunks": [
+        "aftersale-account#0"
+      ]
+    },
+    {
+      "name": "忘记密码",
+      "type": "操作入口",
+      "desc": [
+        "在登录页点击「忘记密码」"
+      ],
+      "chunks": [
+        "aftersale-account#1"
+      ]
+    },
+    {
+      "name": "验证码",
+      "type": "数值限制",
+      "desc": [
+        "通过绑定手机号接收验证码后即可重置密码"
+      ],
+      "chunks": [
+        "aftersale-account#1"
+      ]
+    },
+    {
+      "name": "账号冻结",
+      "type": "政策",
+      "desc": [
+        "账号因连续输入错误密码或异地登录被冻结"
+      ],
+      "chunks": [
+        "aftersale-account#2"
+      ]
+    },
+    {
+      "name": "错误密码",
+      "type": "操作入口",
+      "desc": [
+        "连续输入错误密码导致账号冻结"
+      ],
+      "chunks": [
+        "aftersale-account#2"
+      ]
+    },
+    {
+      "name": "短信提醒",
+      "type": "操作入口",
+      "desc": [
+        "账号冻结后发送短信提醒"
+      ],
+      "chunks": [
+        "aftersale-account#2"
+      ]
+    },
+    {
+      "name": "联系客服",
+      "type": "操作入口",
+      "desc": [
+        "用户需要联系客服验证身份后解冻账号"
+      ],
+      "chunks": [
+        "aftersale-account#2"
+      ]
+    },
+    {
+      "name": "临时冻结",
+      "type": "数值限制",
+      "desc": [
+        "账号被临时冻结1小时"
+      ],
+      "chunks": [
+        "aftersale-account#2"
+      ]
+    },
+    {
+      "name": "自动解冻",
+      "type": "数值限制",
+      "desc": [
+        "1小时后自动解冻"
+      ],
+      "chunks": [
+        "aftersale-account#2"
+      ]
+    },
+    {
+      "name": "异地登录",
+      "type": "操作入口",
+      "desc": [
+        "系统检测到账号在短时间内从多个异地登录"
+      ],
+      "chunks": [
+        "aftersale-account#2"
+      ]
+    },
+    {
+      "name": "专业版",
+      "type": "产品版本",
+      "desc": [
+        "专业版主账号最多可以创建 5 个子账号",
+        "专业版自购买之日起 7 天内，如果累计上课时长不超过 2 小时，可以申请全额退款。",
+        "专业版最多 12 人同时上台",
+        "专业版是支持分组讨论的产品版本",
+        "专业版的云端回放保存 365 天",
+        "支持下载回放为 MP4 文件"
+      ],
+      "chunks": [
+        "aftersale-account#3",
+        "aftersale-refund#0",
+        "howto-interaction#1",
+        "howto-interaction#3",
+        "howto-recording#2",
+        "howto-recording#3",
+        "presale-plans#0",
+        "presale-plans#2",
+        "presale-trial#0",
+        "presale-trial#1"
+      ]
+    },
+    {
+      "name": "机构版",
+      "type": "产品版本",
+      "desc": [
+        "机构版主账号不限数量",
+        "机构版的退款按采购合同约定执行",
+        "机构版是支持分组讨论的产品版本",
+        "机构版可以永久保存云端回放",
+        "支持下载回放为 MP4 文件",
+        "机构版适合学校与大型培训机构，上台人数与旁听人数可按需定制，提供独立域名、单点登录和专属客户成功经理，价格需要联系销售报价"
+      ],
+      "chunks": [
+        "aftersale-account#3",
+        "aftersale-refund#1",
+        "howto-interaction#3",
+        "howto-recording#2",
+        "howto-recording#3",
+        "presale-plans#0",
+        "presale-plans#2",
+        "presale-trial#0",
+        "presale-trial#1"
+      ]
+    },
+    {
+      "name": "讲师",
+      "type": "角色",
+      "desc": [
+        "子账号可以被分配「讲师」或「助教」角色",
+        "录制内容包括黑板区、讲师和上台学生的音视频，不包括私聊消息。"
+      ],
+      "chunks": [
+        "aftersale-account#3",
+        "howto-device#2",
+        "howto-recording#0",
+        "howto-schedule#3"
+      ]
+    },
+    {
+      "name": "助教",
+      "type": "角色",
+      "desc": [
+        "子账号可以被分配「讲师」或「助教」角色"
+      ],
+      "chunks": [
+        "aftersale-account#3"
+      ]
+    },
+    {
+      "name": "课程",
+      "type": "功能",
+      "desc": [
+        "讲师可以创建课程"
+      ],
+      "chunks": [
+        "aftersale-account#3"
+      ]
+    },
+    {
+      "name": "回放",
+      "type": "功能",
+      "desc": [
+        "主账号删除子账号后，该子账号创建的课程和回放会转移到主账号名下",
+        "支持生成分享链接和设置访问密码及有效期"
+      ],
+      "chunks": [
+        "aftersale-account#3",
+        "howto-recording#3"
+      ]
+    },
+    {
+      "name": "子账号",
+      "type": "",
+      "desc": [],
+      "chunks": [
+        "aftersale-account#3"
+      ]
+    },
+    {
+      "name": "个人版",
+      "type": "产品版本",
+      "desc": [
+        "个人版自购买之日起 7 天内，如果累计上课时长不超过 2 小时，可以申请全额退款。",
+        "个人版最多 6 人同时上台",
+        "个人版的云端回放保存 90 天",
+        "仅支持在线观看",
+        "个人版适合独立讲师，单个教室最多支持 6 人同时上台、50 人旁听，云端存储空间 20GB，价格为每年 980 元",
+        "个人版可以随时升级到专业版"
+      ],
+      "chunks": [
+        "aftersale-refund#0",
+        "howto-interaction#1",
+        "howto-recording#2",
+        "howto-recording#3",
+        "presale-plans#0",
+        "presale-plans#2",
+        "presale-trial#1"
+      ]
+    },
+    {
+      "name": "退款",
+      "type": "政策",
+      "desc": [
+        "超过 7 天或累计上课时长超过 2 小时的订单，按剩余天数比例退款，并扣除 10% 的手续费。",
+        "退款按采购合同约定执行",
+        "用户申请退款的政策"
+      ],
+      "chunks": [
+        "aftersale-refund#0",
+        "aftersale-refund#1",
+        "aftersale-refund#2"
+      ]
+    },
+    {
+      "name": "差价订单",
+      "type": "操作入口",
+      "desc": [
+        "通过升级产生的差价订单，与原订单合并计算退款金额。"
+      ],
+      "chunks": [
+        "aftersale-refund#0"
+      ]
+    },
+    {
+      "name": "账户中心",
+      "type": "操作入口",
+      "desc": [
+        "用户进行订单管理的操作入口",
+        "开票入口位于「账户中心 - 订单管理 - 申请发票」。"
+      ],
+      "chunks": [
+        "aftersale-refund#2",
+        "presale-trial#2"
+      ]
+    },
+    {
+      "name": "订单管理",
+      "type": "操作入口",
+      "desc": [
+        "用户进行订单管理的操作入口",
+        "开票入口位于「账户中心 - 订单管理 - 申请发票」。"
+      ],
+      "chunks": [
+        "aftersale-refund#2",
+        "presale-trial#2"
+      ]
+    },
+    {
+      "name": "申请退款",
+      "type": "操作入口",
+      "desc": [
+        "用户申请退款的操作入口"
+      ],
+      "chunks": [
+        "aftersale-refund#2"
+      ]
+    },
+    {
+      "name": "云端回放",
+      "type": "功能",
+      "desc": [
+        "支持云端回放的功能",
+        "云端回放占用云端存储空间"
+      ],
+      "chunks": [
+        "aftersale-refund#2",
+        "howto-recording#2"
+      ]
+    },
+    {
+      "name": "免费体验",
+      "type": "状态",
+      "desc": [
+        "账号降级后的状态"
+      ],
+      "chunks": [
+        "aftersale-refund#2"
+      ]
+    },
+    {
+      "name": "对公转账",
+      "type": "操作类型",
+      "desc": [
+        "订单付款方式为对公转账",
+        "对公转账需要在订单页面上传转账凭证，财务会在 1 到 3 个工作日内确认到账并开通服务。"
+      ],
+      "chunks": [
+        "aftersale-refund#2",
+        "presale-trial#1"
+      ]
+    },
+    {
+      "name": "审核",
+      "type": "",
+      "desc": [],
+      "chunks": [
+        "aftersale-refund#2"
+      ]
+    },
+    {
+      "name": "原路退回",
+      "type": "",
+      "desc": [],
+      "chunks": [
+        "aftersale-refund#2"
+      ]
+    },
+    {
+      "name": "优惠券或活动价购买",
+      "type": "政策",
+      "desc": [
+        "使用优惠券或活动价购买且活动规则注明不退款的订单"
+      ],
+      "chunks": [
+        "aftersale-refund#3"
+      ]
+    },
+    {
+      "name": "账号被封禁",
+      "type": "政策",
+      "desc": [
+        "账号因违反用户协议被封禁的订单"
+      ],
+      "chunks": [
+        "aftersale-refund#3"
+      ]
+    },
+    {
+      "name": "增值税专用发票未退回",
+      "type": "政策",
+      "desc": [
+        "已开具增值税专用发票但未退回发票的订单"
+      ],
+      "chunks": [
+        "aftersale-refund#3"
+      ]
+    },
+    {
+      "name": "退款政策",
+      "type": "",
+      "desc": [],
+      "chunks": [
+        "aftersale-refund#3"
+      ]
+    },
+    {
+      "name": "Windows 10",
+      "type": "数值限制",
+      "desc": [
+        "支持 Windows 10 及以上系统"
+      ],
+      "chunks": [
+        "howto-device#0"
+      ]
+    },
+    {
+      "name": "macOS 12",
+      "type": "数值限制",
+      "desc": [
+        "支持 macOS 12 及以上系统"
+      ],
+      "chunks": [
+        "howto-device#0"
+      ]
+    },
+    {
+      "name": "iPadOS 15",
+      "type": "数值限制",
+      "desc": [
+        "支持 iPadOS 15 及以上系统"
+      ],
+      "chunks": [
+        "howto-device#0"
+      ]
+    },
+    {
+      "name": "Android 9",
+      "type": "数值限制",
+      "desc": [
+        "支持 Android 9 及以上系统"
+      ],
+      "chunks": [
+        "howto-device#0"
+      ]
+    },
+    {
+      "name": "Chrome",
+      "type": "操作入口",
+      "desc": [
+        "网页端支持最新版本的 Chrome 和 Edge 浏览器"
+      ],
+      "chunks": [
+        "howto-device#0"
+      ]
+    },
+    {
+      "name": "Edge",
+      "type": "操作入口",
+      "desc": [
+        "网页端支持最新版本的 Chrome 和 Edge 浏览器"
+      ],
+      "chunks": [
+        "howto-device#0"
+      ]
+    },
+    {
+      "name": "IE 浏览器",
+      "type": "政策",
+      "desc": [
+        "网页端不支持 IE 浏览器"
+      ],
+      "chunks": [
+        "howto-device#0"
+      ]
+    },
+    {
+      "name": "客户端",
+      "type": "",
+      "desc": [],
+      "chunks": [
+        "howto-device#0"
+      ]
+    },
+    {
+      "name": "网页端",
+      "type": "",
+      "desc": [],
+      "chunks": [
+        "howto-device#0"
+      ]
+    },
+    {
+      "name": "设备检测",
+      "type": "功能",
+      "desc": [
+        "系统在进入教室前会自动进行设备检测，包括摄像头、麦克风、扬声器和网络。"
+      ],
+      "chunks": [
+        "howto-device#1"
+      ]
+    },
+    {
+      "name": "设置 - 设备检测",
+      "type": "操作入口",
+      "desc": [
+        "可以在客户端中手动进行设备检测。"
+      ],
+      "chunks": [
+        "howto-device#1"
+      ]
+    },
+    {
+      "name": "带宽",
+      "type": "数值限制",
+      "desc": [
+        "单人上台建议上下行带宽均不低于 2Mbps，讲师建议上行带宽不低于 4Mbps。",
+        "关闭占用带宽的下载任务"
+      ],
+      "chunks": [
+        "howto-device#2",
+        "howto-device#3"
+      ]
+    },
+    {
+      "name": "丢包率",
+      "type": "数值限制",
+      "desc": [
+        "如果网络检测显示丢包率超过 5%，建议切换到有线网络或更换网络环境。"
+      ],
+      "chunks": [
+        "howto-device#2"
+      ]
+    },
+    {
+      "name": "单人上台",
+      "type": "",
+      "desc": [],
+      "chunks": [
+        "howto-device#2"
+      ]
+    },
+    {
+      "name": "网络检测",
+      "type": "",
+      "desc": [],
+      "chunks": [
+        "howto-device#2"
+      ]
+    },
+    {
+      "name": "摄像头",
+      "type": "设备",
+      "desc": [
+        "摄像头无法打开"
+      ],
+      "chunks": [
+        "howto-device#3"
+      ]
+    },
+    {
+      "name": "系统设置",
+      "type": "设置",
+      "desc": [
+        "系统设置中是否允许客户端访问摄像头"
+      ],
+      "chunks": [
+        "howto-device#3"
+      ]
+    },
+    {
+      "name": "微信视频",
+      "type": "软件",
+      "desc": [
+        "其他正在占用摄像头的软件"
+      ],
+      "chunks": [
+        "howto-device#3"
+      ]
+    },
+    {
+      "name": "麦克风",
+      "type": "设备",
+      "desc": [
+        "讲师在设备检测中确认选择了正确的麦克风"
+      ],
+      "chunks": [
+        "howto-device#3"
+      ]
+    },
+    {
+      "name": "系统静音",
+      "type": "状态",
+      "desc": [
+        "麦克风是否被系统静音"
+      ],
+      "chunks": [
+        "howto-device#3"
+      ]
+    },
+    {
+      "name": "视频清晰度",
+      "type": "设置",
+      "desc": [
+        "视频清晰度调整为「流畅」"
+      ],
+      "chunks": [
+        "howto-device#3"
+      ]
+    },
+    {
+      "name": "黑板区",
+      "type": "操作入口",
+      "desc": [
+        "讲师可以在黑板区上传课件",
+        "录制内容包括黑板区、讲师和上台学生的音视频，不包括私聊消息。"
+      ],
+      "chunks": [
+        "howto-interaction#0",
+        "howto-recording#0"
+      ]
+    },
+    {
+      "name": "PPT",
+      "type": "功能",
+      "desc": [
+        "PPT 课件会保留动画效果，但不支持嵌入的音频和视频"
+      ],
+      "chunks": [
+        "howto-interaction#0"
+      ]
+    },
+    {
+      "name": "PDF",
+      "type": "功能",
+      "desc": [
+        "支持 PDF 格式的课件上传"
+      ],
+      "chunks": [
+        "howto-interaction#0"
+      ]
+    },
+    {
+      "name": "Word",
+      "type": "功能",
+      "desc": [
+        "支持 Word 格式的课件上传"
+      ],
+      "chunks": [
+        "howto-interaction#0"
+      ]
+    },
+    {
+      "name": "图片格式",
+      "type": "功能",
+      "desc": [
+        "支持图片格式的课件上传"
+      ],
+      "chunks": [
+        "howto-interaction#0"
+      ]
+    },
+    {
+      "name": "媒体文件",
+      "type": "功能",
+      "desc": [
+        "建议将音视频单独上传为媒体文件"
+      ],
+      "chunks": [
+        "howto-interaction#0"
+      ]
+    },
+    {
+      "name": "200MB",
+      "type": "数值限制",
+      "desc": [
+        "单个文件不超过 200MB"
+      ],
+      "chunks": [
+        "howto-interaction#0"
+      ]
+    },
+    {
+      "name": "上台发言",
+      "type": "功能",
+      "desc": [
+        "讲师可以把学生拖动到讲台区，让学生上台发言"
+      ],
+      "chunks": [
+        "howto-interaction#1"
+      ]
+    },
+    {
+      "name": "黑板书写权限",
+      "type": "功能",
+      "desc": [
+        "讲师可以给上台学生授权黑板书写权限，授权后学生可以在黑板上书写和标注"
+      ],
+      "chunks": [
+        "howto-interaction#1"
+      ]
+    },
+    {
+      "name": "答题器",
+      "type": "功能",
+      "desc": [
+        "讲师可以发起单选、多选和判断题答题，学生作答后系统实时统计正确率。"
+      ],
+      "chunks": [
+        "howto-interaction#2"
+      ]
+    },
+    {
+      "name": "课程报告",
+      "type": "功能",
+      "desc": [
+        "答题结果会保存在课程报告中。"
+      ],
+      "chunks": [
+        "howto-interaction#2"
+      ]
+    },
+    {
+      "name": "课程详情",
+      "type": "操作入口",
+      "desc": [
+        "可以在「课程详情 - 课堂报告」中导出为 Excel。",
+        "讲师可以在其中生成分享链接"
+      ],
+      "chunks": [
+        "howto-interaction#2",
+        "howto-recording#3"
+      ]
+    },
+    {
+      "name": "分组讨论",
+      "type": "功能",
+      "desc": [
+        "分组讨论是课堂互动工具中的一个功能"
+      ],
+      "chunks": [
+        "howto-interaction#3"
+      ]
+    },
+    {
+      "name": "奖杯",
+      "type": "功能",
+      "desc": [
+        "讲师可以给学生发放奖杯"
+      ],
+      "chunks": [
+        "howto-interaction#4"
+      ]
+    },
+    {
+      "name": "课堂报告",
+      "type": "功能",
+      "desc": [
+        "奖杯数会计入课堂报告"
+      ],
+      "chunks": [
+        "howto-interaction#4"
+      ]
+    },
+    {
+      "name": "录制",
+      "type": "操作入口",
+      "desc": [
+        "讲师在教室顶部工具栏点击「录制」按钮即可开始云端录制。"
+      ],
+      "chunks": [
+        "howto-recording#0"
+      ]
+    },
+    {
+      "name": "自动录制",
+      "type": "功能",
+      "desc": [
+        "可以在创建课程时勾选「自动录制」，上课后系统自动开始录制。"
+      ],
+      "chunks": [
+        "howto-recording#0"
+      ]
+    },
+    {
+      "name": "云端录制",
+      "type": "操作入口",
+      "desc": [
+        "讲师在教室顶部工具栏点击「录制」按钮即可开始云端录制。"
+      ],
+      "chunks": [
+        "howto-recording#0"
+      ]
+    },
+    {
+      "name": "上台学生",
+      "type": "内容",
+      "desc": [
+        "录制内容包括黑板区、讲师和上台学生的音视频，不包括私聊消息。"
+      ],
+      "chunks": [
+        "howto-recording#0"
+      ]
+    },
+    {
+      "name": "私聊消息",
+      "type": "内容",
+      "desc": [
+        "录制内容包括黑板区、讲师和上台学生的音视频，不包括私聊消息。"
+      ],
+      "chunks": [
+        "howto-recording#0"
+      ]
+    },
+    {
+      "name": "回放生成",
+      "type": "功能",
+      "desc": [
+        "回放生成是录课与回放的一部分"
+      ],
+      "chunks": [
+        "howto-recording#1"
+      ]
+    },
+    {
+      "name": "课程时长",
+      "type": "数值限制",
+      "desc": [
+        "课程时长超过 3 小时会影响回放生成时间"
+      ],
+      "chunks": [
+        "howto-recording#1"
+      ]
+    },
+    {
+      "name": "存储空间",
+      "type": "数值限制",
+      "desc": [
+        "存储空间用满后将无法继续录制"
+      ],
+      "chunks": [
+        "howto-recording#2"
+      ]
+    },
+    {
+      "name": "回放没有声音",
+      "type": "问题",
+      "desc": [
+        "回放没有声音"
+      ],
+      "chunks": [
+        "howto-recording#4"
+      ]
+    },
+    {
+      "name": "麦克风静音",
+      "type": "操作",
+      "desc": [
+        "确认麦克风没有被静音"
+      ],
+      "chunks": [
+        "howto-recording#4"
+      ]
+    },
+    {
+      "name": "录制开始时间",
+      "type": "时间",
+      "desc": [
+        "录制开始时间晚于讲师开口的时间"
+      ],
+      "chunks": [
+        "howto-recording#4"
+      ]
+    },
+    {
+      "name": "课程 ID",
+      "type": "标识",
+      "desc": [
+        "用于联系客服的课程标识"
+      ],
+      "chunks": [
+        "howto-recording#4"
+      ]
+    },
+    {
+      "name": "单次课",
+      "type": "功能",
+      "desc": [
+        "用于创建单次课程的功能"
+      ],
+      "chunks": [
+        "howto-schedule#0"
+      ]
+    },
+    {
+      "name": "时长",
+      "type": "数值限制",
+      "desc": [
+        "单次课的时长限制"
+      ],
+      "chunks": [
+        "howto-schedule#0"
+      ]
+    },
+    {
+      "name": "循环课",
+      "type": "功能",
+      "desc": [
+        "在「新建课程」中选择「循环课」，设置每周上课的日期、开始时间和总课次，系统会自动生成全部课节。"
+      ],
+      "chunks": [
+        "howto-schedule#1"
+      ]
+    },
+    {
+      "name": "课节",
+      "type": "数值限制",
+      "desc": [
+        "循环课最多可以一次生成 100 个课节。"
+      ],
+      "chunks": [
+        "howto-schedule#1"
+      ]
+    },
+    {
+      "name": "学生管理",
+      "type": "操作入口",
+      "desc": [
+        "用于批量导入学生的操作入口"
+      ],
+      "chunks": [
+        "howto-schedule#2"
+      ]
+    },
+    {
+      "name": "Excel 模板",
+      "type": "文件",
+      "desc": [
+        "用于批量导入学生的 Excel 模板"
+      ],
+      "chunks": [
+        "howto-schedule#2"
+      ]
+    },
+    {
+      "name": "导入学生",
+      "type": "功能",
+      "desc": [
+        "通过 Excel 模板批量导入学生"
+      ],
+      "chunks": [
+        "howto-schedule#2"
+      ]
+    },
+    {
+      "name": "500",
+      "type": "数值限制",
+      "desc": [
+        "单次导入学生数量上限为 500 名"
+      ],
+      "chunks": [
+        "howto-schedule#2"
+      ]
+    },
+    {
+      "name": "提前进入教室",
+      "type": "操作入口",
+      "desc": [
+        "讲师可以在上课前 30 分钟进入教室准备课件，学生最早可以提前 10 分钟进入。"
+      ],
+      "chunks": [
+        "howto-schedule#3"
+      ]
+    },
+    {
+      "name": "学生",
+      "type": "",
+      "desc": [],
+      "chunks": [
+        "howto-schedule#3"
+      ]
+    },
+    {
+      "name": "云端存储空间",
+      "type": "",
+      "desc": [
+        "专业版试用期间云端存储空间限制为 5GB"
+      ],
+      "chunks": [
+        "presale-plans#0",
+        "presale-trial#0"
+      ]
+    },
+    {
+      "name": "价格",
+      "type": "",
+      "desc": [],
+      "chunks": [
+        "presale-plans#0"
+      ]
+    },
+    {
+      "name": "按年付费",
+      "type": "政策",
+      "desc": [
+        "所有版本均按年付费，暂不支持按月付费。"
+      ],
+      "chunks": [
+        "presale-plans#1"
+      ]
+    },
+    {
+      "name": "续费提醒",
+      "type": "政策",
+      "desc": [
+        "套餐到期前 30 天，系统会通过短信和站内信提醒续费。"
+      ],
+      "chunks": [
+        "presale-plans#1"
+      ]
+    },
+    {
+      "name": "宽限期",
+      "type": "政策",
+      "desc": [
+        "到期后账号进入 15 天宽限期，宽限期内可以正常登录和查看回放，但不能创建新课程。"
+      ],
+      "chunks": [
+        "presale-plans#1"
+      ]
+    },
+    {
+      "name": "账号降级",
+      "type": "政策",
+      "desc": [
+        "宽限期结束仍未续费，账号降级为免费体验状态。"
+      ],
+      "chunks": [
+        "presale-plans#1"
+      ]
+    },
+    {
+      "name": "所有版本",
+      "type": "",
+      "desc": [],
+      "chunks": [
+        "presale-plans#1"
+      ]
+    },
+    {
+      "name": "套餐到期前 30 天",
+      "type": "",
+      "desc": [],
+      "chunks": [
+        "presale-plans#1"
+      ]
+    },
+    {
+      "name": "到期后账号",
+      "type": "",
+      "desc": [],
+      "chunks": [
+        "presale-plans#1"
+      ]
+    },
+    {
+      "name": "宽限期结束",
+      "type": "",
+      "desc": [],
+      "chunks": [
+        "presale-plans#1"
+      ]
+    },
+    {
+      "name": "课程和回放数据",
+      "type": "数据",
+      "desc": [
+        "试用结束后如果没有购买，课程和回放数据会保留 30 天"
+      ],
+      "chunks": [
+        "presale-trial#0"
+      ]
+    },
+    {
+      "name": "试用期",
+      "type": "时间限制",
+      "desc": [
+        "机构客户可以申请最长 30 天的机构版试用"
+      ],
+      "chunks": [
+        "presale-trial#0"
+      ]
+    },
+    {
+      "name": "新注册用户",
+      "type": "",
+      "desc": [],
+      "chunks": [
+        "presale-trial#0"
+      ]
+    },
+    {
+      "name": "机构客户",
+      "type": "",
+      "desc": [],
+      "chunks": [
+        "presale-trial#0"
+      ]
+    },
+    {
+      "name": "增值税普通发票",
+      "type": "政策",
+      "desc": [
+        "支持开具增值税普通发票和增值税专用发票。"
+      ],
+      "chunks": [
+        "presale-trial#2"
+      ]
+    },
+    {
+      "name": "增值税专用发票",
+      "type": "政策",
+      "desc": [
+        "支持开具增值税专用发票和增值税普通发票。"
+      ],
+      "chunks": [
+        "presale-trial#2"
+      ]
+    },
+    {
+      "name": "申请发票",
+      "type": "操作入口",
+      "desc": [
+        "开票入口位于「账户中心 - 订单管理 - 申请发票」。"
+      ],
+      "chunks": [
+        "presale-trial#2"
+      ]
+    },
+    {
+      "name": "电子发票",
+      "type": "数值限制",
+      "desc": [
+        "提交后 5 个工作日内发送电子发票到预留邮箱。"
+      ],
+      "chunks": [
+        "presale-trial#2"
+      ]
+    },
+    {
+      "name": "企业税号",
+      "type": "政策",
+      "desc": [
+        "开具增值税专用发票需要提供企业税号、开户行、银行账号、注册地址和电话。"
+      ],
+      "chunks": [
+        "presale-trial#2"
+      ]
+    },
+    {
+      "name": "开户行",
+      "type": "政策",
+      "desc": [
+        "开具增值税专用发票需要提供企业税号、开户行、银行账号、注册地址和电话。"
+      ],
+      "chunks": [
+        "presale-trial#2"
+      ]
+    },
+    {
+      "name": "银行账号",
+      "type": "政策",
+      "desc": [
+        "开具增值税专用发票需要提供企业税号、开户行、银行账号、注册地址和电话。"
+      ],
+      "chunks": [
+        "presale-trial#2"
+      ]
+    },
+    {
+      "name": "注册地址",
+      "type": "政策",
+      "desc": [
+        "开具增值税专用发票需要提供企业税号、开户行、银行账号、注册地址和电话。"
+      ],
+      "chunks": [
+        "presale-trial#2"
+      ]
+    },
+    {
+      "name": "电话",
+      "type": "政策",
+      "desc": [
+        "开具增值税专用发票需要提供企业税号、开户行、银行账号、注册地址和电话。"
+      ],
+      "chunks": [
+        "presale-trial#2"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "src": "更换绑定手机号",
+      "tgt": "短信验证码",
+      "desc": [
+        "更换手机号需要验证旧手机号和新手机号的短信验证码"
+      ],
+      "keywords": "验证,短信,更换手机号",
+      "chunks": [
+        "aftersale-account#0"
+      ]
+    },
+    {
+      "src": "更换绑定手机号",
+      "tgt": "身份证正反面照片",
+      "desc": [
+        "如果旧手机号已经停用，需要提交身份证正反面照片"
+      ],
+      "keywords": "停用,身份证,审核",
+      "chunks": [
+        "aftersale-account#0"
+      ]
+    },
+    {
+      "src": "更换绑定手机号",
+      "tgt": "账号近期的订单号",
+      "desc": [
+        "如果旧手机号已经停用，需要提交账号近期的订单号"
+      ],
+      "keywords": "停用,订单号,审核",
+      "chunks": [
+        "aftersale-account#0"
+      ]
+    },
+    {
+      "src": "更换绑定手机号",
+      "tgt": "客服人工审核",
+      "desc": [
+        "如果旧手机号已经停用，需要由客服人工审核"
+      ],
+      "keywords": "停用,人工审核,客服",
+      "chunks": [
+        "aftersale-account#0"
+      ]
+    },
+    {
+      "src": "客服人工审核",
+      "tgt": "审核时间",
+      "desc": [
+        "审核时间为 2 个工作日"
+      ],
+      "keywords": "审核,时间,客服",
+      "chunks": [
+        "aftersale-account#0"
+      ]
+    },
+    {
+      "src": "忘记密码",
+      "tgt": "验证码",
+      "desc": [
+        "通过绑定手机号接收验证码后即可重置密码"
+      ],
+      "keywords": "密码重置,验证码,绑定手机号",
+      "chunks": [
+        "aftersale-account#1"
+      ]
+    },
+    {
+      "src": "账号冻结",
+      "tgt": "错误密码",
+      "desc": [
+        "账号因连续输入错误密码被冻结"
+      ],
+      "keywords": "账号冻结,错误密码,连续输入",
+      "chunks": [
+        "aftersale-account#2"
+      ]
+    },
+    {
+      "src": "账号冻结",
+      "tgt": "异地登录",
+      "desc": [
+        "账号因短时间内从多个异地登录被冻结"
+      ],
+      "keywords": "账号冻结,异地登录,系统检测",
+      "chunks": [
+        "aftersale-account#2"
+      ]
+    },
+    {
+      "src": "账号冻结",
+      "tgt": "短信提醒",
+      "desc": [
+        "账号冻结后发送短信提醒"
+      ],
+      "keywords": "账号冻结,短信提醒,身份验证",
+      "chunks": [
+        "aftersale-account#2"
+      ]
+    },
+    {
+      "src": "账号冻结",
+      "tgt": "联系客服",
+      "desc": [
+        "用户需要联系客服验证身份后解冻"
+      ],
+      "keywords": "账号冻结,联系客服,身份验证",
+      "chunks": [
+        "aftersale-account#2"
+      ]
+    },
+    {
+      "src": "临时冻结",
+      "tgt": "自动解冻",
+      "desc": [
+        "1小时后自动解冻"
+      ],
+      "keywords": "临时冻结,自动解冻,时间限制",
+      "chunks": [
+        "aftersale-account#2"
+      ]
+    },
+    {
+      "src": "专业版",
+      "tgt": "子账号",
+      "desc": [
+        "专业版主账号最多可以创建 5 个子账号"
+      ],
+      "keywords": "产品版本,子账号,数量限制",
+      "chunks": [
+        "aftersale-account#3"
+      ]
+    },
+    {
+      "src": "机构版",
+      "tgt": "子账号",
+      "desc": [
+        "机构版主账号不限数量"
+      ],
+      "keywords": "产品版本,子账号,数量限制",
+      "chunks": [
+        "aftersale-account#3"
+      ]
+    },
+    {
+      "src": "讲师",
+      "tgt": "课程",
+      "desc": [
+        "讲师可以创建课程"
+      ],
+      "keywords": "角色,功能,创建",
+      "chunks": [
+        "aftersale-account#3"
+      ]
+    },
+    {
+      "src": "子账号",
+      "tgt": "回放",
+      "desc": [
+        "主账号删除子账号后，该子账号创建的课程和回放会转移到主账号名下"
+      ],
+      "keywords": "子账号,回放,转移",
+      "chunks": [
+        "aftersale-account#3"
+      ]
+    },
+    {
+      "src": "个人版",
+      "tgt": "退款",
+      "desc": [
+        "个人版自购买之日起 7 天内，如果累计上课时长不超过 2 小时，可以申请全额退款。"
+      ],
+      "keywords": "退款政策,个人版,全额退款",
+      "chunks": [
+        "aftersale-refund#0"
+      ]
+    },
+    {
+      "src": "专业版",
+      "tgt": "退款",
+      "desc": [
+        "专业版自购买之日起 7 天内，如果累计上课时长不超过 2 小时，可以申请全额退款。"
+      ],
+      "keywords": "退款政策,专业版,全额退款",
+      "chunks": [
+        "aftersale-refund#0"
+      ]
+    },
+    {
+      "src": "差价订单",
+      "tgt": "退款",
+      "desc": [
+        "通过升级产生的差价订单，与原订单合并计算退款金额。"
+      ],
+      "keywords": "退款政策,差价订单,合并计算",
+      "chunks": [
+        "aftersale-refund#0"
+      ]
+    },
+    {
+      "src": "机构版",
+      "tgt": "退款",
+      "desc": [
+        "机构版的退款按采购合同约定执行"
+      ],
+      "keywords": "退款政策,机构版,采购合同",
+      "chunks": [
+        "aftersale-refund#1"
+      ]
+    },
+    {
+      "src": "账户中心",
+      "tgt": "订单管理",
+      "desc": [
+        "用户在账户中心中选择订单管理"
+      ],
+      "keywords": "操作入口,导航,流程",
+      "chunks": [
+        "aftersale-refund#2"
+      ]
+    },
+    {
+      "src": "订单管理",
+      "tgt": "申请退款",
+      "desc": [
+        "用户在订单管理中点击申请退款"
+      ],
+      "keywords": "操作入口,流程,退款",
+      "chunks": [
+        "aftersale-refund#2"
+      ]
+    },
+    {
+      "src": "退款",
+      "tgt": "审核",
+      "desc": [
+        "客服在1个工作日内审核退款申请"
+      ],
+      "keywords": "审核,流程,退款",
+      "chunks": [
+        "aftersale-refund#2"
+      ]
+    },
+    {
+      "src": "退款",
+      "tgt": "原路退回",
+      "desc": [
+        "审核通过后，款项在7个工作日内原路退回"
+      ],
+      "keywords": "退款,流程,时间",
+      "chunks": [
+        "aftersale-refund#2"
+      ]
+    },
+    {
+      "src": "退款",
+      "tgt": "对公转账",
+      "desc": [
+        "对公转账的订单退回到原付款账户"
+      ],
+      "keywords": "退款,付款方式,流程",
+      "chunks": [
+        "aftersale-refund#2"
+      ]
+    },
+    {
+      "src": "退款",
+      "tgt": "免费体验",
+      "desc": [
+        "退款完成后，账号立即降级为免费体验状态"
+      ],
+      "keywords": "退款,状态,降级",
+      "chunks": [
+        "aftersale-refund#2"
+      ]
+    },
+    {
+      "src": "云端回放",
+      "tgt": "免费体验",
+      "desc": [
+        "云端回放保留30天"
+      ],
+      "keywords": "功能,保留时间,云端回放",
+      "chunks": [
+        "aftersale-refund#2"
+      ]
+    },
+    {
+      "src": "优惠券或活动价购买",
+      "tgt": "退款政策",
+      "desc": [
+        "使用优惠券或活动价购买且活动规则注明不退款的订单不支持退款"
+      ],
+      "keywords": "退款政策,优惠券,活动价",
+      "chunks": [
+        "aftersale-refund#3"
+      ]
+    },
+    {
+      "src": "账号被封禁",
+      "tgt": "退款政策",
+      "desc": [
+        "账号因违反用户协议被封禁的订单不支持退款"
+      ],
+      "keywords": "退款政策,账号封禁,用户协议",
+      "chunks": [
+        "aftersale-refund#3"
+      ]
+    },
+    {
+      "src": "增值税专用发票未退回",
+      "tgt": "退款政策",
+      "desc": [
+        "已开具增值税专用发票但未退回发票的订单不支持退款"
+      ],
+      "keywords": "退款政策,发票,增值税",
+      "chunks": [
+        "aftersale-refund#3"
+      ]
+    },
+    {
+      "src": "客户端",
+      "tgt": "Windows 10",
+      "desc": [
+        "客户端支持 Windows 10 及以上系统"
+      ],
+      "keywords": "支持,系统,客户端",
+      "chunks": [
+        "howto-device#0"
+      ]
+    },
+    {
+      "src": "客户端",
+      "tgt": "macOS 12",
+      "desc": [
+        "客户端支持 macOS 12 及以上系统"
+      ],
+      "keywords": "支持,系统,客户端",
+      "chunks": [
+        "howto-device#0"
+      ]
+    },
+    {
+      "src": "客户端",
+      "tgt": "iPadOS 15",
+      "desc": [
+        "客户端支持 iPadOS 15 及以上系统"
+      ],
+      "keywords": "支持,系统,客户端",
+      "chunks": [
+        "howto-device#0"
+      ]
+    },
+    {
+      "src": "客户端",
+      "tgt": "Android 9",
+      "desc": [
+        "客户端支持 Android 9 及以上系统"
+      ],
+      "keywords": "支持,系统,客户端",
+      "chunks": [
+        "howto-device#0"
+      ]
+    },
+    {
+      "src": "网页端",
+      "tgt": "Chrome",
+      "desc": [
+        "网页端支持最新版本的 Chrome 和 Edge 浏览器"
+      ],
+      "keywords": "支持,浏览器,网页端",
+      "chunks": [
+        "howto-device#0"
+      ]
+    },
+    {
+      "src": "网页端",
+      "tgt": "Edge",
+      "desc": [
+        "网页端支持最新版本的 Chrome 和 Edge 浏览器"
+      ],
+      "keywords": "支持,浏览器,网页端",
+      "chunks": [
+        "howto-device#0"
+      ]
+    },
+    {
+      "src": "网页端",
+      "tgt": "IE 浏览器",
+      "desc": [
+        "网页端不支持 IE 浏览器"
+      ],
+      "keywords": "不支持,浏览器,网页端",
+      "chunks": [
+        "howto-device#0"
+      ]
+    },
+    {
+      "src": "设备检测",
+      "tgt": "设置 - 设备检测",
+      "desc": [
+        "系统在进入教室前会自动进行设备检测，而「设置 - 设备检测」是手动检测的入口。"
+      ],
+      "keywords": "设备检测,自动检测,手动检测,操作入口",
+      "chunks": [
+        "howto-device#1"
+      ]
+    },
+    {
+      "src": "带宽",
+      "tgt": "单人上台",
+      "desc": [
+        "单人上台建议上下行带宽均不低于 2Mbps。"
+      ],
+      "keywords": "带宽,单人上台,网络要求",
+      "chunks": [
+        "howto-device#2"
+      ]
+    },
+    {
+      "src": "带宽",
+      "tgt": "讲师",
+      "desc": [
+        "讲师建议上行带宽不低于 4Mbps。"
+      ],
+      "keywords": "带宽,讲师,网络要求",
+      "chunks": [
+        "howto-device#2"
+      ]
+    },
+    {
+      "src": "丢包率",
+      "tgt": "网络检测",
+      "desc": [
+        "如果网络检测显示丢包率超过 5%，建议切换到有线网络或更换网络环境。"
+      ],
+      "keywords": "丢包率,网络检测,网络要求",
+      "chunks": [
+        "howto-device#2"
+      ]
+    },
+    {
+      "src": "摄像头",
+      "tgt": "系统设置",
+      "desc": [
+        "请检查系统设置中是否允许客户端访问摄像头"
+      ],
+      "keywords": "摄像头,系统设置,访问权限",
+      "chunks": [
+        "howto-device#3"
+      ]
+    },
+    {
+      "src": "摄像头",
+      "tgt": "微信视频",
+      "desc": [
+        "关闭其他正在占用摄像头的软件，例如微信视频或会议软件"
+      ],
+      "keywords": "摄像头,微信视频,占用",
+      "chunks": [
+        "howto-device#3"
+      ]
+    },
+    {
+      "src": "麦克风",
+      "tgt": "系统静音",
+      "desc": [
+        "麦克风是否被系统静音"
+      ],
+      "keywords": "麦克风,系统静音,状态",
+      "chunks": [
+        "howto-device#3"
+      ]
+    },
+    {
+      "src": "视频清晰度",
+      "tgt": "带宽",
+      "desc": [
+        "关闭占用带宽的下载任务，或在教室设置中将视频清晰度调整为「流畅」"
+      ],
+      "keywords": "视频清晰度,带宽,调整",
+      "chunks": [
+        "howto-device#3"
+      ]
+    },
+    {
+      "src": "黑板区",
+      "tgt": "PPT",
+      "desc": [
+        "黑板区支持上传 PPT 格式的课件"
+      ],
+      "keywords": "上传,课件,格式",
+      "chunks": [
+        "howto-interaction#0"
+      ]
+    },
+    {
+      "src": "黑板区",
+      "tgt": "PDF",
+      "desc": [
+        "黑板区支持上传 PDF 格式的课件"
+      ],
+      "keywords": "上传,课件,格式",
+      "chunks": [
+        "howto-interaction#0"
+      ]
+    },
+    {
+      "src": "黑板区",
+      "tgt": "Word",
+      "desc": [
+        "黑板区支持上传 Word 格式的课件"
+      ],
+      "keywords": "上传,课件,格式",
+      "chunks": [
+        "howto-interaction#0"
+      ]
+    },
+    {
+      "src": "黑板区",
+      "tgt": "图片格式",
+      "desc": [
+        "黑板区支持上传图片格式的课件"
+      ],
+      "keywords": "上传,课件,格式",
+      "chunks": [
+        "howto-interaction#0"
+      ]
+    },
+    {
+      "src": "黑板区",
+      "tgt": "200MB",
+      "desc": [
+        "黑板区上传课件单个文件不超过 200MB"
+      ],
+      "keywords": "上传,限制,大小",
+      "chunks": [
+        "howto-interaction#0"
+      ]
+    },
+    {
+      "src": "PPT",
+      "tgt": "媒体文件",
+      "desc": [
+        "PPT 课件不支持嵌入音频和视频，建议单独上传媒体文件"
+      ],
+      "keywords": "限制,音视频,上传",
+      "chunks": [
+        "howto-interaction#0"
+      ]
+    },
+    {
+      "src": "个人版",
+      "tgt": "上台发言",
+      "desc": [
+        "个人版最多 6 人同时上台"
+      ],
+      "keywords": "产品版本,功能,人数限制",
+      "chunks": [
+        "howto-interaction#1"
+      ]
+    },
+    {
+      "src": "专业版",
+      "tgt": "上台发言",
+      "desc": [
+        "专业版最多 12 人同时上台"
+      ],
+      "keywords": "产品版本,功能,人数限制",
+      "chunks": [
+        "howto-interaction#1"
+      ]
+    },
+    {
+      "src": "上台发言",
+      "tgt": "黑板书写权限",
+      "desc": [
+        "讲师可以给上台学生授权黑板书写权限，授权后学生可以在黑板上书写和标注"
+      ],
+      "keywords": "功能,权限,书写,标注",
+      "chunks": [
+        "howto-interaction#1"
+      ]
+    },
+    {
+      "src": "答题器",
+      "tgt": "课程报告",
+      "desc": [
+        "答题结果会保存在课程报告中。"
+      ],
+      "keywords": "答题结果,保存,课程报告",
+      "chunks": [
+        "howto-interaction#2"
+      ]
+    },
+    {
+      "src": "课程报告",
+      "tgt": "课程详情",
+      "desc": [
+        "可以在「课程详情 - 课堂报告」中导出为 Excel。"
+      ],
+      "keywords": "导出,Excel,课程详情",
+      "chunks": [
+        "howto-interaction#2"
+      ]
+    },
+    {
+      "src": "分组讨论",
+      "tgt": "专业版",
+      "desc": [
+        "分组讨论只有专业版和机构版支持"
+      ],
+      "keywords": "支持,功能,产品版本",
+      "chunks": [
+        "howto-interaction#3"
+      ]
+    },
+    {
+      "src": "分组讨论",
+      "tgt": "机构版",
+      "desc": [
+        "分组讨论只有专业版和机构版支持"
+      ],
+      "keywords": "支持,功能,产品版本",
+      "chunks": [
+        "howto-interaction#3"
+      ]
+    },
+    {
+      "src": "奖杯",
+      "tgt": "课堂报告",
+      "desc": [
+        "奖杯数会计入课堂报告"
+      ],
+      "keywords": "奖杯,课堂报告,计入",
+      "chunks": [
+        "howto-interaction#4"
+      ]
+    },
+    {
+      "src": "录制",
+      "tgt": "云端录制",
+      "desc": [
+        "讲师在教室顶部工具栏点击「录制」按钮即可开始云端录制。"
+      ],
+      "keywords": "操作入口,云端录制",
+      "chunks": [
+        "howto-recording#0"
+      ]
+    },
+    {
+      "src": "自动录制",
+      "tgt": "云端录制",
+      "desc": [
+        "可以在创建课程时勾选「自动录制」，上课后系统自动开始录制。"
+      ],
+      "keywords": "功能,自动录制",
+      "chunks": [
+        "howto-recording#0"
+      ]
+    },
+    {
+      "src": "录制",
+      "tgt": "黑板区",
+      "desc": [
+        "录制内容包括黑板区、讲师和上台学生的音视频，不包括私聊消息。"
+      ],
+      "keywords": "内容,录制",
+      "chunks": [
+        "howto-recording#0"
+      ]
+    },
+    {
+      "src": "录制",
+      "tgt": "讲师",
+      "desc": [
+        "录制内容包括黑板区、讲师和上台学生的音视频，不包括私聊消息。"
+      ],
+      "keywords": "内容,录制",
+      "chunks": [
+        "howto-recording#0"
+      ]
+    },
+    {
+      "src": "录制",
+      "tgt": "上台学生",
+      "desc": [
+        "录制内容包括黑板区、讲师和上台学生的音视频，不包括私聊消息。"
+      ],
+      "keywords": "内容,录制",
+      "chunks": [
+        "howto-recording#0"
+      ]
+    },
+    {
+      "src": "录制",
+      "tgt": "私聊消息",
+      "desc": [
+        "录制内容包括黑板区、讲师和上台学生的音视频，不包括私聊消息。"
+      ],
+      "keywords": "内容,录制",
+      "chunks": [
+        "howto-recording#0"
+      ]
+    },
+    {
+      "src": "回放生成",
+      "tgt": "课程时长",
+      "desc": [
+        "课程时长超过 3 小时会影响回放生成时间"
+      ],
+      "keywords": "回放生成,课程时长,时间影响",
+      "chunks": [
+        "howto-recording#1"
+      ]
+    },
+    {
+      "src": "个人版",
+      "tgt": "云端回放",
+      "desc": [
+        "个人版的云端回放保存 90 天"
+      ],
+      "keywords": "保存期限,产品版本,云端回放",
+      "chunks": [
+        "howto-recording#2"
+      ]
+    },
+    {
+      "src": "专业版",
+      "tgt": "云端回放",
+      "desc": [
+        "专业版的云端回放保存 365 天"
+      ],
+      "keywords": "保存期限,产品版本,云端回放",
+      "chunks": [
+        "howto-recording#2"
+      ]
+    },
+    {
+      "src": "机构版",
+      "tgt": "云端回放",
+      "desc": [
+        "机构版可以永久保存云端回放"
+      ],
+      "keywords": "保存期限,产品版本,云端回放",
+      "chunks": [
+        "howto-recording#2"
+      ]
+    },
+    {
+      "src": "云端回放",
+      "tgt": "存储空间",
+      "desc": [
+        "云端回放占用云端存储空间"
+      ],
+      "keywords": "存储空间,云端回放,占用",
+      "chunks": [
+        "howto-recording#2"
+      ]
+    },
+    {
+      "src": "专业版",
+      "tgt": "回放",
+      "desc": [
+        "专业版支持下载回放为 MP4 文件"
+      ],
+      "keywords": "产品版本,功能,下载",
+      "chunks": [
+        "howto-recording#3"
+      ]
+    },
+    {
+      "src": "机构版",
+      "tgt": "回放",
+      "desc": [
+        "机构版支持下载回放为 MP4 文件"
+      ],
+      "keywords": "产品版本,功能,下载",
+      "chunks": [
+        "howto-recording#3"
+      ]
+    },
+    {
+      "src": "个人版",
+      "tgt": "回放",
+      "desc": [
+        "个人版仅支持在线观看"
+      ],
+      "keywords": "产品版本,功能,在线观看",
+      "chunks": [
+        "howto-recording#3"
+      ]
+    },
+    {
+      "src": "课程详情",
+      "tgt": "回放",
+      "desc": [
+        "讲师可以在「课程详情 - 回放」中生成分享链接"
+      ],
+      "keywords": "操作入口,功能,分享链接",
+      "chunks": [
+        "howto-recording#3"
+      ]
+    },
+    {
+      "src": "回放没有声音",
+      "tgt": "麦克风静音",
+      "desc": [
+        "回放没有声音时，需确认麦克风没有被静音"
+      ],
+      "keywords": "回放问题,麦克风,静音",
+      "chunks": [
+        "howto-recording#4"
+      ]
+    },
+    {
+      "src": "回放没有声音",
+      "tgt": "录制开始时间",
+      "desc": [
+        "回放没有声音时，需确认录制开始时间晚于讲师开口的时间"
+      ],
+      "keywords": "回放问题,时间,录制",
+      "chunks": [
+        "howto-recording#4"
+      ]
+    },
+    {
+      "src": "回放没有声音",
+      "tgt": "课程 ID",
+      "desc": [
+        "如果仍然没有声音，请提供课程 ID 联系客服排查"
+      ],
+      "keywords": "回放问题,客服,课程ID",
+      "chunks": [
+        "howto-recording#4"
+      ]
+    },
+    {
+      "src": "单次课",
+      "tgt": "时长",
+      "desc": [
+        "单次课的时长最短 15 分钟，最长 6 小时"
+      ],
+      "keywords": "时长限制,单次课,课程设置",
+      "chunks": [
+        "howto-schedule#0"
+      ]
+    },
+    {
+      "src": "循环课",
+      "tgt": "课节",
+      "desc": [
+        "循环课最多可以一次生成 100 个课节。"
+      ],
+      "keywords": "生成,课节,数量",
+      "chunks": [
+        "howto-schedule#1"
+      ]
+    },
+    {
+      "src": "学生管理",
+      "tgt": "Excel 模板",
+      "desc": [
+        "在「学生管理 - 下载模板」中获取 Excel 模板"
+      ],
+      "keywords": "下载,模板,学生管理",
+      "chunks": [
+        "howto-schedule#2"
+      ]
+    },
+    {
+      "src": "导入学生",
+      "tgt": "500",
+      "desc": [
+        "单次最多导入 500 名学生"
+      ],
+      "keywords": "导入限制,学生数量,单次",
+      "chunks": [
+        "howto-schedule#2"
+      ]
+    },
+    {
+      "src": "讲师",
+      "tgt": "提前进入教室",
+      "desc": [
+        "讲师可以在上课前 30 分钟进入教室准备课件"
+      ],
+      "keywords": "讲师,提前进入教室,上课前30分钟",
+      "chunks": [
+        "howto-schedule#3"
+      ]
+    },
+    {
+      "src": "学生",
+      "tgt": "提前进入教室",
+      "desc": [
+        "学生最早可以提前 10 分钟进入"
+      ],
+      "keywords": "学生,提前进入教室,上课前10分钟",
+      "chunks": [
+        "howto-schedule#3"
+      ]
+    },
+    {
+      "src": "个人版",
+      "tgt": "云端存储空间",
+      "desc": [
+        "个人版云端存储空间为 20GB"
+      ],
+      "keywords": "存储空间,个人版,容量",
+      "chunks": [
+        "presale-plans#0"
+      ]
+    },
+    {
+      "src": "个人版",
+      "tgt": "价格",
+      "desc": [
+        "个人版价格为每年 980 元"
+      ],
+      "keywords": "价格,个人版,年费",
+      "chunks": [
+        "presale-plans#0"
+      ]
+    },
+    {
+      "src": "专业版",
+      "tgt": "云端存储空间",
+      "desc": [
+        "专业版云端存储空间为 200GB",
+        "专业版试用期间云端存储空间限制为 5GB"
+      ],
+      "keywords": "存储空间,专业版,容量，数值限制,存储空间",
+      "chunks": [
+        "presale-plans#0",
+        "presale-trial#0"
+      ]
+    },
+    {
+      "src": "专业版",
+      "tgt": "价格",
+      "desc": [
+        "专业版价格为每年 4800 元"
+      ],
+      "keywords": "价格,专业版,年费",
+      "chunks": [
+        "presale-plans#0"
+      ]
+    },
+    {
+      "src": "机构版",
+      "tgt": "价格",
+      "desc": [
+        "机构版价格需要联系销售报价"
+      ],
+      "keywords": "价格,机构版,销售",
+      "chunks": [
+        "presale-plans#0"
+      ]
+    },
+    {
+      "src": "按年付费",
+      "tgt": "所有版本",
+      "desc": [
+        "所有版本均按年付费，暂不支持按月付费。"
+      ],
+      "keywords": "付费方式,计费周期",
+      "chunks": [
+        "presale-plans#1"
+      ]
+    },
+    {
+      "src": "续费提醒",
+      "tgt": "套餐到期前 30 天",
+      "desc": [
+        "套餐到期前 30 天，系统会通过短信和站内信提醒续费。"
+      ],
+      "keywords": "提醒机制,续费通知",
+      "chunks": [
+        "presale-plans#1"
+      ]
+    },
+    {
+      "src": "宽限期",
+      "tgt": "到期后账号",
+      "desc": [
+        "到期后账号进入 15 天宽限期，宽限期内可以正常登录和查看回放，但不能创建新课程。"
+      ],
+      "keywords": "宽限期政策,账号状态",
+      "chunks": [
+        "presale-plans#1"
+      ]
+    },
+    {
+      "src": "账号降级",
+      "tgt": "宽限期结束",
+      "desc": [
+        "宽限期结束仍未续费，账号降级为免费体验状态。"
+      ],
+      "keywords": "降级机制,免费体验",
+      "chunks": [
+        "presale-plans#1"
+      ]
+    },
+    {
+      "src": "个人版",
+      "tgt": "专业版",
+      "desc": [
+        "个人版可以随时升级到专业版，升级费用按剩余天数折算差价，升级后立即生效"
+      ],
+      "keywords": "升级,费用,生效",
+      "chunks": [
+        "presale-plans#2"
+      ]
+    },
+    {
+      "src": "专业版",
+      "tgt": "机构版",
+      "desc": [
+        "专业版升级到机构版需要联系销售，由销售提供迁移方案"
+      ],
+      "keywords": "升级,联系销售,迁移方案",
+      "chunks": [
+        "presale-plans#2"
+      ]
+    },
+    {
+      "src": "个人版",
+      "tgt": "机构版",
+      "desc": [
+        "暂不支持从高版本降级到低版本，如需降级请在当前套餐到期后重新购买低版本"
+      ],
+      "keywords": "降级,到期,重新购买",
+      "chunks": [
+        "presale-plans#2"
+      ]
+    },
+    {
+      "src": "新注册用户",
+      "tgt": "专业版",
+      "desc": [
+        "新注册用户可以免费试用专业版 14 天"
+      ],
+      "keywords": "免费试用,产品版本",
+      "chunks": [
+        "presale-trial#0"
+      ]
+    },
+    {
+      "src": "试用期",
+      "tgt": "课程和回放数据",
+      "desc": [
+        "试用结束后如果没有购买，课程和回放数据会保留 30 天"
+      ],
+      "keywords": "数据保留,时间限制",
+      "chunks": [
+        "presale-trial#0"
+      ]
+    },
+    {
+      "src": "机构客户",
+      "tgt": "机构版",
+      "desc": [
+        "机构客户如需更长的试用期，可以由销售申请最长 30 天的机构版试用"
+      ],
+      "keywords": "试用期,机构版",
+      "chunks": [
+        "presale-trial#0"
+      ]
+    },
+    {
+      "src": "个人版",
+      "tgt": "对公转账",
+      "desc": [
+        "个人版支持对公转账作为支付方式。"
+      ],
+      "keywords": "支付方式,对公转账,个人版",
+      "chunks": [
+        "presale-trial#1"
+      ]
+    },
+    {
+      "src": "专业版",
+      "tgt": "对公转账",
+      "desc": [
+        "专业版支持对公转账作为支付方式。"
+      ],
+      "keywords": "支付方式,对公转账,专业版",
+      "chunks": [
+        "presale-trial#1"
+      ]
+    },
+    {
+      "src": "机构版",
+      "tgt": "对公转账",
+      "desc": [
+        "机构版支持对公转账作为支付方式。"
+      ],
+      "keywords": "支付方式,对公转账,机构版",
+      "chunks": [
+        "presale-trial#1"
+      ]
+    },
+    {
+      "src": "增值税普通发票",
+      "tgt": "增值税专用发票",
+      "desc": [
+        "支持开具增值税普通发票和增值税专用发票。"
+      ],
+      "keywords": "发票类型,支持类型",
+      "chunks": [
+        "presale-trial#2"
+      ]
+    },
+    {
+      "src": "账户中心",
+      "tgt": "申请发票",
+      "desc": [
+        "开票入口位于「账户中心 - 订单管理 - 申请发票」。"
+      ],
+      "keywords": "操作入口,路径",
+      "chunks": [
+        "presale-trial#2"
+      ]
+    },
+    {
+      "src": "订单管理",
+      "tgt": "申请发票",
+      "desc": [
+        "开票入口位于「账户中心 - 订单管理 - 申请发票」。"
+      ],
+      "keywords": "操作入口,路径",
+      "chunks": [
+        "presale-trial#2"
+      ]
+    },
+    {
+      "src": "申请发票",
+      "tgt": "电子发票",
+      "desc": [
+        "提交后 5 个工作日内发送电子发票到预留邮箱。"
+      ],
+      "keywords": "发送时间,电子发票",
+      "chunks": [
+        "presale-trial#2"
+      ]
+    },
+    {
+      "src": "增值税专用发票",
+      "tgt": "企业税号",
+      "desc": [
+        "开具增值税专用发票需要提供企业税号、开户行、银行账号、注册地址和电话。"
+      ],
+      "keywords": "发票要求,信息提供",
+      "chunks": [
+        "presale-trial#2"
+      ]
+    },
+    {
+      "src": "增值税专用发票",
+      "tgt": "开户行",
+      "desc": [
+        "开具增值税专用发票需要提供企业税号、开户行、银行账号、注册地址和电话。"
+      ],
+      "keywords": "发票要求,信息提供",
+      "chunks": [
+        "presale-trial#2"
+      ]
+    },
+    {
+      "src": "增值税专用发票",
+      "tgt": "银行账号",
+      "desc": [
+        "开具增值税专用发票需要提供企业税号、开户行、银行账号、注册地址和电话。"
+      ],
+      "keywords": "发票要求,信息提供",
+      "chunks": [
+        "presale-trial#2"
+      ]
+    },
+    {
+      "src": "增值税专用发票",
+      "tgt": "注册地址",
+      "desc": [
+        "开具增值税专用发票需要提供企业税号、开户行、银行账号、注册地址和电话。"
+      ],
+      "keywords": "发票要求,信息提供",
+      "chunks": [
+        "presale-trial#2"
+      ]
+    },
+    {
+      "src": "增值税专用发票",
+      "tgt": "电话",
+      "desc": [
+        "开具增值税专用发票需要提供企业税号、开户行、银行账号、注册地址和电话。"
+      ],
+      "keywords": "发票要求,信息提供",
+      "chunks": [
+        "presale-trial#2"
+      ]
+    }
+  ]
+}

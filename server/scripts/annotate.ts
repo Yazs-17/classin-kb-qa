@@ -346,8 +346,56 @@ fetch("/api/state").then((r) => r.json()).then((s) => {
 });
 </script></body></html>`;
 
+/**
+ * 增量模式：保留已有任务和标注，只为新增的最终回答（新题目、新方案）追加任务。
+ * 已有任务的 produced / autoCorrect 按最新评测结果重算，新增任务不抽样，全部加入。
+ */
+function prepareAppend() {
+  const tasksFile = join(ANNO_DIR, "tasks.json");
+  const machineFile = join(ANNO_DIR, "machine.json");
+  const prev = JSON.parse(readFileSync(tasksFile, "utf8")) as { seed: number; createdAt: string; tasks: Task[] };
+  const machine = JSON.parse(readFileSync(machineFile, "utf8")) as Record<string, Machine>;
+  const { chunks } = loadKnowledgeBase(join(ROOT, "data/kb"));
+  const chunkById = new Map(chunks.map((c) => [c.id, c]));
+  const title = (id: string) => {
+    const c = chunkById.get(id);
+    return c ? [c.docTitle, ...c.headings.slice(1)].join(" > ") : id;
+  };
+  const keyOf = (qid: string, refused: boolean, text: string) => `${qid}|${refused ? "REFUSED" : normalize(text)}`;
+  const byKey = new Map<string, string>();
+  for (const t of prev.tasks.filter((t) => t.kind === "answer")) {
+    byKey.set(keyOf(t.qid, !!t.refused, (t.sentences ?? []).map((s) => s.text).join("")), t.tid);
+    machine[t.tid].produced = [];
+  }
+  let n = prev.tasks.filter((t) => t.kind === "answer").length;
+  const added: Task[] = [];
+  for (const { id: vid, rows } of loadBench()) {
+    for (const r of rows) {
+      const refused = r.status === "refused";
+      const k = keyOf(r.id, refused, r.answer);
+      let tid = byKey.get(k);
+      if (!tid) {
+        tid = `a${String(++n).padStart(3, "0")}`;
+        byKey.set(k, tid);
+        added.push({
+          tid, kind: "answer", qid: r.id, question: r.question, refused,
+          sentences: r.sentences.map((s) => ({ text: s.text, sources: s.citations.map((c) => ({ title: title(c.chunkId), quote: c.quote })) })),
+        });
+        machine[tid] = { autoCorrect: r.correct, produced: [] };
+      }
+      machine[tid].autoCorrect = r.correct;
+      if (!machine[tid].produced!.includes(vid)) machine[tid].produced!.push(vid);
+    }
+  }
+  const tasks = [...prev.tasks, ...added];
+  writeFileSync(tasksFile, JSON.stringify({ ...prev, updatedAt: new Date().toISOString(), tasks }, null, 2));
+  writeFileSync(machineFile, JSON.stringify(machine, null, 2));
+  console.log(`增量追加 answer 任务 ${added.length} 条（${added[0]?.tid ?? "-"} ~ ${added.at(-1)?.tid ?? "-"}），任务总数 ${tasks.length}`);
+}
+
 const cmd = process.argv[2];
-if (cmd === "prepare") prepare();
+if (cmd === "prepare" && process.argv.includes("--append")) prepareAppend();
+else if (cmd === "prepare") prepare();
 else if (cmd === "serve") serve();
 else {
   console.log("用法：npm run annotate -- prepare | serve --annotator 名字");

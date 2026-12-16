@@ -29,7 +29,8 @@
       "passageJudge": false,
       "sag2": false,
       "generator": "llm",
-      "supportJudge": false
+      "supportJudge": false,
+      "graph": false
     }
   },
   "rows": [
@@ -157,7 +158,7 @@
         "llmInputChars": 1345,
         "judgeCalls": 0,
         "modelMs": 1435,
-        "latencyMs": 1436
+        "latencyMs": 1435
       },
       "passage": null,
       "support": null,
@@ -247,7 +248,7 @@
         "llmInputChars": 1316,
         "judgeCalls": 0,
         "modelMs": 2198,
-        "latencyMs": 2199
+        "latencyMs": 2198
       },
       "passage": null,
       "support": null,
@@ -472,7 +473,7 @@
         "llmInputChars": 1281,
         "judgeCalls": 0,
         "modelMs": 1748,
-        "latencyMs": 1750
+        "latencyMs": 1749
       },
       "passage": null,
       "support": null,
@@ -517,7 +518,7 @@
         "llmInputChars": 1122,
         "judgeCalls": 0,
         "modelMs": 1958,
-        "latencyMs": 1959
+        "latencyMs": 1958
       },
       "passage": null,
       "support": null,
@@ -607,7 +608,7 @@
         "llmInputChars": 1235,
         "judgeCalls": 0,
         "modelMs": 2067,
-        "latencyMs": 2068
+        "latencyMs": 2067
       },
       "passage": null,
       "support": null,
@@ -652,7 +653,7 @@
         "llmInputChars": 1121,
         "judgeCalls": 0,
         "modelMs": 1545,
-        "latencyMs": 1545
+        "latencyMs": 1546
       },
       "passage": null,
       "support": null,
@@ -697,7 +698,7 @@
         "llmInputChars": 1119,
         "judgeCalls": 0,
         "modelMs": 1658,
-        "latencyMs": 1659
+        "latencyMs": 1658
       },
       "passage": null,
       "support": null,
@@ -742,7 +743,7 @@
         "llmInputChars": 1157,
         "judgeCalls": 0,
         "modelMs": 2399,
-        "latencyMs": 2400
+        "latencyMs": 2399
       },
       "passage": null,
       "support": null,
@@ -787,7 +788,7 @@
         "llmInputChars": 1124,
         "judgeCalls": 0,
         "modelMs": 2775,
-        "latencyMs": 2776
+        "latencyMs": 2775
       },
       "passage": null,
       "support": null,
@@ -977,7 +978,7 @@
         "llmInputChars": 1002,
         "judgeCalls": 0,
         "modelMs": 3273,
-        "latencyMs": 3273
+        "latencyMs": 3274
       },
       "passage": null,
       "support": null,
@@ -1022,7 +1023,7 @@
         "llmInputChars": 1051,
         "judgeCalls": 0,
         "modelMs": 1327,
-        "latencyMs": 1328
+        "latencyMs": 1327
       },
       "passage": null,
       "support": null,
@@ -1067,7 +1068,7 @@
         "llmInputChars": 1012,
         "judgeCalls": 0,
         "modelMs": 2627,
-        "latencyMs": 2628
+        "latencyMs": 2627
       },
       "passage": null,
       "support": null,
@@ -1157,7 +1158,7 @@
         "llmInputChars": 1181,
         "judgeCalls": 0,
         "modelMs": 1516,
-        "latencyMs": 1516
+        "latencyMs": 1517
       },
       "passage": null,
       "support": null,
@@ -1202,7 +1203,7 @@
         "llmInputChars": 1059,
         "judgeCalls": 0,
         "modelMs": 2224,
-        "latencyMs": 2224
+        "latencyMs": 2225
       },
       "passage": null,
       "support": null,
@@ -1247,7 +1248,7 @@
         "llmInputChars": 1267,
         "judgeCalls": 0,
         "modelMs": 1552,
-        "latencyMs": 1552
+        "latencyMs": 1553
       },
       "passage": null,
       "support": null,
@@ -1472,7 +1473,7 @@
         "llmInputChars": 1036,
         "judgeCalls": 0,
         "modelMs": 1527,
-        "latencyMs": 1528
+        "latencyMs": 1527
       },
       "passage": null,
       "support": null,
@@ -1507,7 +1508,7 @@
         "llmInputChars": 1014,
         "judgeCalls": 0,
         "modelMs": 484,
-        "latencyMs": 484
+        "latencyMs": 485
       },
       "passage": null,
       "support": null,
@@ -1539,7 +1540,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -1571,7 +1572,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       "passage": null,
       "support": null,
@@ -1603,7 +1604,7 @@
         "llmInputChars": 1238,
         "judgeCalls": 0,
         "modelMs": 497,
-        "latencyMs": 497
+        "latencyMs": 498
       },
       "passage": null,
       "support": null,
@@ -1699,7 +1700,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -1827,7 +1828,7 @@
         "llmInputChars": 1317,
         "judgeCalls": 0,
         "modelMs": 559,
-        "latencyMs": 560
+        "latencyMs": 559
       },
       "passage": null,
       "support": null,
@@ -1946,7 +1947,7 @@
         "llmInputChars": 1119,
         "judgeCalls": 0,
         "modelMs": 1563,
-        "latencyMs": 1563
+        "latencyMs": 1564
       },
       "passage": null,
       "support": null,
@@ -1991,7 +1992,7 @@
         "llmInputChars": 1110,
         "judgeCalls": 0,
         "modelMs": 2733,
-        "latencyMs": 2734
+        "latencyMs": 2733
       },
       "passage": null,
       "support": null,
@@ -2081,7 +2082,7 @@
         "llmInputChars": 1001,
         "judgeCalls": 0,
         "modelMs": 1896,
-        "latencyMs": 1896
+        "latencyMs": 1897
       },
       "passage": null,
       "support": null,
@@ -2126,7 +2127,7 @@
         "llmInputChars": 1185,
         "judgeCalls": 0,
         "modelMs": 2523,
-        "latencyMs": 2524
+        "latencyMs": 2523
       },
       "passage": null,
       "support": null,
@@ -2171,7 +2172,7 @@
         "llmInputChars": 1129,
         "judgeCalls": 0,
         "modelMs": 1398,
-        "latencyMs": 1398
+        "latencyMs": 1399
       },
       "passage": null,
       "support": null,
@@ -2306,7 +2307,7 @@
         "llmInputChars": 1153,
         "judgeCalls": 0,
         "modelMs": 1575,
-        "latencyMs": 1576
+        "latencyMs": 1575
       },
       "passage": null,
       "support": null,
@@ -2351,7 +2352,7 @@
         "llmInputChars": 1262,
         "judgeCalls": 0,
         "modelMs": 1505,
-        "latencyMs": 1505
+        "latencyMs": 1506
       },
       "passage": null,
       "support": null,
@@ -2386,7 +2387,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -2431,7 +2432,7 @@
         "llmInputChars": 1157,
         "judgeCalls": 0,
         "modelMs": 2195,
-        "latencyMs": 2196
+        "latencyMs": 2195
       },
       "passage": null,
       "support": null,
@@ -2476,7 +2477,7 @@
         "llmInputChars": 1276,
         "judgeCalls": 0,
         "modelMs": 2741,
-        "latencyMs": 2741
+        "latencyMs": 2742
       },
       "passage": null,
       "support": null,
@@ -2511,7 +2512,7 @@
         "llmInputChars": 1284,
         "judgeCalls": 0,
         "modelMs": 1531,
-        "latencyMs": 1532
+        "latencyMs": 1531
       },
       "passage": null,
       "support": null,
@@ -2571,7 +2572,7 @@
         "llmInputChars": 1244,
         "judgeCalls": 0,
         "modelMs": 2891,
-        "latencyMs": 2891
+        "latencyMs": 2892
       },
       "passage": null,
       "support": null,
@@ -2706,7 +2707,7 @@
         "llmInputChars": 1187,
         "judgeCalls": 0,
         "modelMs": 1890,
-        "latencyMs": 1891
+        "latencyMs": 1892
       },
       "passage": null,
       "support": null,
@@ -2741,7 +2742,7 @@
         "llmInputChars": 1355,
         "judgeCalls": 0,
         "modelMs": 595,
-        "latencyMs": 595
+        "latencyMs": 596
       },
       "passage": null,
       "support": null,
@@ -2982,7 +2983,7 @@
         "llmInputChars": 1113,
         "judgeCalls": 0,
         "modelMs": 434,
-        "latencyMs": 435
+        "latencyMs": 434
       },
       "passage": null,
       "support": null,
@@ -3014,7 +3015,7 @@
         "llmInputChars": 1210,
         "judgeCalls": 0,
         "modelMs": 462,
-        "latencyMs": 463
+        "latencyMs": 462
       },
       "passage": null,
       "support": null,
@@ -3046,7 +3047,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -3127,6 +3128,1035 @@
       "answerP": null,
       "route": null,
       "dropped": []
+    },
+    {
+      "id": "m01",
+      "split": "test",
+      "type": "multihop",
+      "question": "支持单点登录的版本，子账号数量有上限吗？",
+      "answerable": true,
+      "status": "partial",
+      "mode": "llm",
+      "answer": "支持单点登录的版本是机构版。",
+      "sentences": [
+        {
+          "text": "支持单点登录的版本是机构版。",
+          "citations": [
+            {
+              "chunkId": "presale-plans#0",
+              "docId": "presale-plans",
+              "quote": "机构版适合学校与大型培训机构，上台人数与旁听人数可按需定制，提供独立域名、单点登录和专属客户成功经理"
+            }
+          ]
+        }
+      ],
+      "retrievedChunks": [
+        "aftersale-account#3",
+        "presale-plans#0",
+        "presale-plans#1",
+        "aftersale-account#2",
+        "aftersale-account#1"
+      ],
+      "correct": false,
+      "cost": {
+        "llmCalls": 1,
+        "llmInputChars": 1237,
+        "judgeCalls": 0,
+        "modelMs": 2891,
+        "latencyMs": 2892
+      },
+      "passage": null,
+      "support": null,
+      "answerP": null,
+      "route": null,
+      "dropped": [
+        {
+          "text": "机构版的子账号数量没有上限。",
+          "reason": "low_support"
+        }
+      ],
+      "retrievalHit": true,
+      "citationHit": false,
+      "keywordHit": false
+    },
+    {
+      "id": "m02",
+      "split": "test",
+      "type": "multihop",
+      "question": "一年 980 元的版本能下载回放吗？",
+      "answerable": true,
+      "status": "partial",
+      "mode": "llm",
+      "answer": "个人版仅支持在线观看。",
+      "sentences": [
+        {
+          "text": "个人版仅支持在线观看。",
+          "citations": [
+            {
+              "chunkId": "howto-recording#3",
+              "docId": "howto-recording",
+              "quote": "个人版仅支持在线观看。"
+            }
+          ]
+        }
+      ],
+      "retrievedChunks": [
+        "howto-recording#3",
+        "presale-plans#1",
+        "presale-plans#0",
+        "howto-recording#2",
+        "presale-plans#2"
+      ],
+      "correct": true,
+      "cost": {
+        "llmCalls": 1,
+        "llmInputChars": 1237,
+        "judgeCalls": 0,
+        "modelMs": 3055,
+        "latencyMs": 3056
+      },
+      "passage": null,
+      "support": null,
+      "answerP": null,
+      "route": null,
+      "dropped": [
+        {
+          "text": "一年 980 元的版本支持下载回放。",
+          "reason": "low_support"
+        }
+      ],
+      "retrievalHit": true,
+      "citationHit": true,
+      "keywordHit": true
+    },
+    {
+      "id": "m03",
+      "split": "test",
+      "type": "multihop",
+      "question": "一年 980 元的版本，回放能保存多久？",
+      "answerable": true,
+      "status": "refused",
+      "refusalReason": "verification_failed",
+      "mode": "llm",
+      "answer": "",
+      "sentences": [],
+      "retrievedChunks": [
+        "howto-recording#2",
+        "presale-plans#0",
+        "presale-plans#1",
+        "presale-plans#2",
+        "howto-recording#3"
+      ],
+      "correct": false,
+      "cost": {
+        "llmCalls": 1,
+        "llmInputChars": 1239,
+        "judgeCalls": 0,
+        "modelMs": 1943,
+        "latencyMs": 1943
+      },
+      "passage": null,
+      "support": null,
+      "answerP": null,
+      "route": null,
+      "dropped": [
+        {
+          "text": "个人版的云端回放保存 90 天。",
+          "reason": "quote_not_found"
+        }
+      ],
+      "retrievalHit": true,
+      "citationHit": false,
+      "keywordHit": false
+    },
+    {
+      "id": "m04",
+      "split": "test",
+      "type": "multihop",
+      "question": "能开 200 人旁听的版本，回放能存多久？",
+      "answerable": true,
+      "status": "answered",
+      "mode": "llm",
+      "answer": "能开 200 人旁听的版本是专业版，回放可以保存 365 天。",
+      "sentences": [
+        {
+          "text": "能开 200 人旁听的版本是专业版，回放可以保存 365 天。",
+          "citations": [
+            {
+              "chunkId": "presale-plans#0",
+              "docId": "presale-plans",
+              "quote": "专业版适合小型培训团队，单个教室最多支持 12 人同时上台、200 人旁听，云端存储空间 200GB，支持 5 个子账号，价格为每年 4800 元。"
+            },
+            {
+              "chunkId": "howto-recording#2",
+              "docId": "howto-recording",
+              "quote": "个人版的云端回放保存 90 天，专业版保存 365 天，机构版可以永久保存。"
+            }
+          ]
+        }
+      ],
+      "retrievedChunks": [
+        "presale-plans#0",
+        "howto-recording#2",
+        "howto-recording#1",
+        "howto-recording#3",
+        "presale-plans#1"
+      ],
+      "correct": true,
+      "cost": {
+        "llmCalls": 1,
+        "llmInputChars": 1182,
+        "judgeCalls": 0,
+        "modelMs": 3821,
+        "latencyMs": 3821
+      },
+      "passage": null,
+      "support": null,
+      "answerP": null,
+      "route": null,
+      "dropped": [],
+      "retrievalHit": true,
+      "citationHit": true,
+      "keywordHit": true
+    },
+    {
+      "id": "m05",
+      "split": "test",
+      "type": "multihop",
+      "question": "能建 5 个子账号的那个版本，一个教室最多几个人同时上台？",
+      "answerable": true,
+      "status": "answered",
+      "mode": "llm",
+      "answer": "能建 5 个子账号的那个版本是专业版，一个教室最多 12 人同时上台。",
+      "sentences": [
+        {
+          "text": "能建 5 个子账号的那个版本是专业版，一个教室最多 12 人同时上台。",
+          "citations": [
+            {
+              "chunkId": "presale-plans#0",
+              "docId": "presale-plans",
+              "quote": "专业版适合小型培训团队，单个教室最多支持 12 人同时上台、200 人旁听，云端存储空间 200GB，支持 5 个子账号，价格为每年 4800 元。"
+            }
+          ]
+        }
+      ],
+      "retrievedChunks": [
+        "presale-plans#0",
+        "aftersale-account#3",
+        "howto-interaction#1",
+        "howto-recording#0",
+        "howto-schedule#3"
+      ],
+      "correct": true,
+      "cost": {
+        "llmCalls": 1,
+        "llmInputChars": 1224,
+        "judgeCalls": 0,
+        "modelMs": 2765,
+        "latencyMs": 2767
+      },
+      "passage": null,
+      "support": null,
+      "answerP": null,
+      "route": null,
+      "dropped": [],
+      "retrievalHit": true,
+      "citationHit": true,
+      "keywordHit": true
+    },
+    {
+      "id": "m06",
+      "split": "test",
+      "type": "multihop",
+      "question": "新用户免费试用的是哪个版本？这个版本能用分组讨论吗？",
+      "answerable": true,
+      "status": "answered",
+      "mode": "llm",
+      "answer": "新用户免费试用的是专业版。这个版本能用分组讨论。",
+      "sentences": [
+        {
+          "text": "新用户免费试用的是专业版。",
+          "citations": [
+            {
+              "chunkId": "presale-trial#0",
+              "docId": "presale-trial",
+              "quote": "新注册用户可以免费试用专业版 14 天"
+            }
+          ]
+        },
+        {
+          "text": "这个版本能用分组讨论。",
+          "citations": [
+            {
+              "chunkId": "howto-interaction#3",
+              "docId": "howto-interaction",
+              "quote": "分组讨论只有专业版和机构版支持"
+            }
+          ]
+        }
+      ],
+      "retrievedChunks": [
+        "presale-trial#0",
+        "howto-interaction#3",
+        "presale-plans#1",
+        "presale-plans#0",
+        "presale-trial#1"
+      ],
+      "correct": true,
+      "cost": {
+        "llmCalls": 1,
+        "llmInputChars": 1337,
+        "judgeCalls": 0,
+        "modelMs": 2325,
+        "latencyMs": 2327
+      },
+      "passage": null,
+      "support": null,
+      "answerP": null,
+      "route": null,
+      "dropped": [],
+      "retrievalHit": true,
+      "citationHit": true,
+      "keywordHit": true
+    },
+    {
+      "id": "m07",
+      "split": "test",
+      "type": "multihop",
+      "question": "需要签采购合同才能买的版本，退款怎么处理？",
+      "answerable": true,
+      "status": "answered",
+      "mode": "llm",
+      "answer": "需要签采购合同才能买的版本是机构版，其退款按采购合同约定执行，客服不能直接受理，需要转交对应的客户成功经理处理。",
+      "sentences": [
+        {
+          "text": "需要签采购合同才能买的版本是机构版，其退款按采购合同约定执行，客服不能直接受理，需要转交对应的客户成功经理处理。",
+          "citations": [
+            {
+              "chunkId": "aftersale-refund#1",
+              "docId": "aftersale-refund",
+              "quote": "机构版的退款按采购合同约定执行，客服不能直接受理，需要转交对应的客户成功经理处理。"
+            }
+          ]
+        }
+      ],
+      "retrievedChunks": [
+        "aftersale-refund#1",
+        "presale-trial#1",
+        "aftersale-refund#0",
+        "presale-plans#2",
+        "aftersale-refund#3"
+      ],
+      "correct": true,
+      "cost": {
+        "llmCalls": 1,
+        "llmInputChars": 1112,
+        "judgeCalls": 0,
+        "modelMs": 2305,
+        "latencyMs": 2306
+      },
+      "passage": null,
+      "support": null,
+      "answerP": null,
+      "route": null,
+      "dropped": [],
+      "retrievalHit": true,
+      "citationHit": true,
+      "keywordHit": true
+    },
+    {
+      "id": "m08",
+      "split": "test",
+      "type": "multihop",
+      "question": "回放可以永久保存的版本怎么购买？",
+      "answerable": true,
+      "status": "answered",
+      "mode": "llm",
+      "answer": "机构版可以永久保存回放，购买机构版需要联系销售报价。",
+      "sentences": [
+        {
+          "text": "机构版可以永久保存回放，购买机构版需要联系销售报价。",
+          "citations": [
+            {
+              "chunkId": "howto-recording#2",
+              "docId": "howto-recording",
+              "quote": "机构版可以永久保存。"
+            }
+          ]
+        }
+      ],
+      "retrievedChunks": [
+        "howto-recording#2",
+        "presale-plans#1",
+        "presale-plans#0",
+        "presale-trial#0",
+        "howto-recording#3"
+      ],
+      "correct": false,
+      "cost": {
+        "llmCalls": 1,
+        "llmInputChars": 1275,
+        "judgeCalls": 0,
+        "modelMs": 2000,
+        "latencyMs": 2000
+      },
+      "passage": null,
+      "support": null,
+      "answerP": null,
+      "route": null,
+      "dropped": [],
+      "retrievalHit": true,
+      "citationHit": false,
+      "keywordHit": false
+    },
+    {
+      "id": "m09",
+      "split": "test",
+      "type": "multihop",
+      "question": "最多 12 人同时上台的版本，能把回放下载成文件吗？",
+      "answerable": true,
+      "status": "answered",
+      "mode": "llm",
+      "answer": "最多 12 人同时上台的版本支持下载回放为 MP4 文件。",
+      "sentences": [
+        {
+          "text": "最多 12 人同时上台的版本支持下载回放为 MP4 文件。",
+          "citations": [
+            {
+              "chunkId": "howto-recording#3",
+              "docId": "howto-recording",
+              "quote": "专业版和机构版支持下载回放为 MP4 文件，个人版仅支持在线观看。"
+            }
+          ]
+        }
+      ],
+      "retrievedChunks": [
+        "howto-recording#3",
+        "presale-plans#0",
+        "howto-interaction#1",
+        "howto-interaction#0",
+        "howto-recording#2"
+      ],
+      "correct": true,
+      "cost": {
+        "llmCalls": 1,
+        "llmInputChars": 1215,
+        "judgeCalls": 0,
+        "modelMs": 1860,
+        "latencyMs": 1861
+      },
+      "passage": null,
+      "support": null,
+      "answerP": null,
+      "route": null,
+      "dropped": [],
+      "retrievalHit": true,
+      "citationHit": true,
+      "keywordHit": true
+    },
+    {
+      "id": "m10",
+      "split": "test",
+      "type": "multihop",
+      "question": "云端存储 200GB 的版本，试用期间存储空间有多大？",
+      "answerable": true,
+      "status": "answered",
+      "mode": "llm",
+      "answer": "云端存储 200GB 的版本，试用期间存储空间限制为 5GB。",
+      "sentences": [
+        {
+          "text": "云端存储 200GB 的版本，试用期间存储空间限制为 5GB。",
+          "citations": [
+            {
+              "chunkId": "presale-trial#0",
+              "docId": "presale-trial",
+              "quote": "试用期间功能与正式专业版一致，但云端存储空间限制为 5GB。"
+            }
+          ]
+        }
+      ],
+      "retrievedChunks": [
+        "presale-trial#0",
+        "presale-plans#0",
+        "howto-recording#2",
+        "presale-plans#1",
+        "presale-trial#1"
+      ],
+      "correct": true,
+      "cost": {
+        "llmCalls": 1,
+        "llmInputChars": 1328,
+        "judgeCalls": 0,
+        "modelMs": 1898,
+        "latencyMs": 1899
+      },
+      "passage": null,
+      "support": null,
+      "answerP": null,
+      "route": null,
+      "dropped": [],
+      "retrievalHit": true,
+      "citationHit": true,
+      "keywordHit": true
+    },
+    {
+      "id": "m11",
+      "split": "test",
+      "type": "multihop",
+      "question": "旁听上限 50 人的版本，超过 7 天退款要扣多少手续费？",
+      "answerable": true,
+      "status": "answered",
+      "mode": "llm",
+      "answer": "超过 7 天或累计上课时长超过 2 小时的订单，按剩余天数比例退款，并扣除 10% 的手续费。",
+      "sentences": [
+        {
+          "text": "超过 7 天或累计上课时长超过 2 小时的订单，按剩余天数比例退款，并扣除 10% 的手续费。",
+          "citations": [
+            {
+              "chunkId": "aftersale-refund#0",
+              "docId": "aftersale-refund",
+              "quote": "超过 7 天或累计上课时长超过 2 小时的订单，按剩余天数比例退款，并扣除 10% 的手续费。"
+            }
+          ]
+        }
+      ],
+      "retrievedChunks": [
+        "aftersale-refund#0",
+        "presale-plans#0",
+        "presale-plans#1",
+        "aftersale-refund#2",
+        "aftersale-refund#1"
+      ],
+      "correct": true,
+      "cost": {
+        "llmCalls": 1,
+        "llmInputChars": 1287,
+        "judgeCalls": 0,
+        "modelMs": 2669,
+        "latencyMs": 2671
+      },
+      "passage": null,
+      "support": null,
+      "answerP": null,
+      "route": null,
+      "dropped": [],
+      "retrievalHit": true,
+      "citationHit": true,
+      "keywordHit": true
+    },
+    {
+      "id": "m12",
+      "split": "test",
+      "type": "multihop",
+      "question": "提供独立域名的版本最长能试用多少天？",
+      "answerable": true,
+      "status": "answered",
+      "mode": "llm",
+      "answer": "机构版试用期最长为 30 天。",
+      "sentences": [
+        {
+          "text": "机构版试用期最长为 30 天。",
+          "citations": [
+            {
+              "chunkId": "presale-trial#0",
+              "docId": "presale-trial",
+              "quote": "机构客户如需更长的试用期，可以由销售申请最长 30 天的机构版试用。"
+            }
+          ]
+        }
+      ],
+      "retrievedChunks": [
+        "presale-trial#0",
+        "presale-plans#0",
+        "presale-plans#1",
+        "presale-trial#1",
+        "presale-plans#2"
+      ],
+      "correct": true,
+      "cost": {
+        "llmCalls": 1,
+        "llmInputChars": 1355,
+        "judgeCalls": 0,
+        "modelMs": 1895,
+        "latencyMs": 1896
+      },
+      "passage": null,
+      "support": null,
+      "answerP": null,
+      "route": null,
+      "dropped": [],
+      "retrievalHit": true,
+      "citationHit": true,
+      "keywordHit": true
+    },
+    {
+      "id": "m13",
+      "split": "test",
+      "type": "multihop",
+      "question": "不能下载回放的那个版本一年多少钱？",
+      "answerable": true,
+      "status": "answered",
+      "mode": "llm",
+      "answer": "不能下载回放的是个人版，个人版的价格为每年 980 元。",
+      "sentences": [
+        {
+          "text": "不能下载回放的是个人版，个人版的价格为每年 980 元。",
+          "citations": [
+            {
+              "chunkId": "presale-plans#0",
+              "docId": "presale-plans",
+              "quote": "个人版适合独立讲师，单个教室最多支持 6 人同时上台、50 人旁听，云端存储空间 20GB，价格为每年 980 元。"
+            }
+          ]
+        }
+      ],
+      "retrievedChunks": [
+        "presale-plans#1",
+        "howto-recording#3",
+        "presale-plans#0",
+        "howto-recording#2",
+        "presale-plans#2"
+      ],
+      "correct": true,
+      "cost": {
+        "llmCalls": 1,
+        "llmInputChars": 1236,
+        "judgeCalls": 0,
+        "modelMs": 2515,
+        "latencyMs": 2515
+      },
+      "passage": null,
+      "support": null,
+      "answerP": null,
+      "route": null,
+      "dropped": [],
+      "retrievalHit": true,
+      "citationHit": true,
+      "keywordHit": true
+    },
+    {
+      "id": "m14",
+      "split": "test",
+      "type": "multihop",
+      "question": "不能用分组讨论的版本，最多能有多少人旁听？",
+      "answerable": true,
+      "status": "refused",
+      "refusalReason": "verification_failed",
+      "mode": "llm",
+      "answer": "",
+      "sentences": [],
+      "retrievedChunks": [
+        "howto-interaction#3",
+        "presale-plans#0",
+        "howto-interaction#1",
+        "presale-plans#1",
+        "aftersale-account#3"
+      ],
+      "correct": false,
+      "cost": {
+        "llmCalls": 1,
+        "llmInputChars": 1274,
+        "judgeCalls": 0,
+        "modelMs": 3223,
+        "latencyMs": 3223
+      },
+      "passage": null,
+      "support": null,
+      "answerP": null,
+      "route": null,
+      "dropped": [
+        {
+          "text": "不能用分组讨论的版本，最多能有 50 人旁听。",
+          "reason": "low_support"
+        }
+      ],
+      "retrievalHit": true,
+      "citationHit": false,
+      "keywordHit": false
+    },
+    {
+      "id": "g01",
+      "split": "test",
+      "type": "global",
+      "question": "专业版比个人版多了哪些能力？",
+      "answerable": true,
+      "status": "answered",
+      "mode": "llm",
+      "answer": "专业版比个人版多了支持 12 人同时上台、200 人旁听，云端存储空间 200GB，支持 5 个子账号。",
+      "sentences": [
+        {
+          "text": "专业版比个人版多了支持 12 人同时上台、200 人旁听，云端存储空间 200GB，支持 5 个子账号。",
+          "citations": [
+            {
+              "chunkId": "presale-plans#0",
+              "docId": "presale-plans",
+              "quote": "专业版适合小型培训团队，单个教室最多支持 12 人同时上台、200 人旁听，云端存储空间 200GB，支持 5 个子账号"
+            }
+          ]
+        }
+      ],
+      "retrievedChunks": [
+        "aftersale-refund#0",
+        "presale-plans#2",
+        "presale-plans#0",
+        "howto-recording#3",
+        "howto-recording#2"
+      ],
+      "correct": false,
+      "cost": {
+        "llmCalls": 1,
+        "llmInputChars": 1243,
+        "judgeCalls": 0,
+        "modelMs": 3072,
+        "latencyMs": 3072
+      },
+      "passage": null,
+      "support": null,
+      "answerP": null,
+      "route": null,
+      "dropped": [],
+      "retrievalHit": true,
+      "citationHit": true,
+      "keywordHit": false
+    },
+    {
+      "id": "g02",
+      "split": "test",
+      "type": "global",
+      "question": "哪些功能只有专业版及以上才能用？",
+      "answerable": true,
+      "status": "partial",
+      "mode": "llm",
+      "answer": "云端存储空间限制为 5GB。",
+      "sentences": [
+        {
+          "text": "云端存储空间限制为 5GB。",
+          "citations": [
+            {
+              "chunkId": "presale-trial#0",
+              "docId": "presale-trial",
+              "quote": "云端存储空间限制为 5GB。"
+            }
+          ]
+        }
+      ],
+      "retrievedChunks": [
+        "presale-trial#0",
+        "presale-plans#2",
+        "aftersale-refund#0",
+        "howto-device#0",
+        "presale-plans#0"
+      ],
+      "correct": false,
+      "cost": {
+        "llmCalls": 1,
+        "llmInputChars": 1357,
+        "judgeCalls": 0,
+        "modelMs": 3231,
+        "latencyMs": 3233
+      },
+      "passage": null,
+      "support": null,
+      "answerP": null,
+      "route": null,
+      "dropped": [
+        {
+          "text": "支持 5 个子账号。",
+          "reason": "quote_not_found"
+        },
+        {
+          "text": "提供独立域名、单点登录和专属客户成功经理。",
+          "reason": "quote_not_found"
+        }
+      ],
+      "retrievalHit": false,
+      "citationHit": false,
+      "keywordHit": false
+    },
+    {
+      "id": "g03",
+      "split": "test",
+      "type": "global",
+      "question": "哪些情况客服不能直接处理，需要转给销售或客户成功经理？",
+      "answerable": true,
+      "status": "answered",
+      "mode": "llm",
+      "answer": "机构版的退款按采购合同约定执行，客服不能直接受理，需要转交对应的客户成功经理处理。",
+      "sentences": [
+        {
+          "text": "机构版的退款按采购合同约定执行，客服不能直接受理，需要转交对应的客户成功经理处理。",
+          "citations": [
+            {
+              "chunkId": "aftersale-refund#1",
+              "docId": "aftersale-refund",
+              "quote": "机构版的退款按采购合同约定执行，客服不能直接受理，需要转交对应的客户成功经理处理。"
+            }
+          ]
+        }
+      ],
+      "retrievedChunks": [
+        "aftersale-refund#1",
+        "presale-trial#1",
+        "presale-plans#2",
+        "aftersale-account#0",
+        "aftersale-refund#3"
+      ],
+      "correct": false,
+      "cost": {
+        "llmCalls": 1,
+        "llmInputChars": 1101,
+        "judgeCalls": 0,
+        "modelMs": 2093,
+        "latencyMs": 2094
+      },
+      "passage": null,
+      "support": null,
+      "answerP": null,
+      "route": null,
+      "dropped": [],
+      "retrievalHit": true,
+      "citationHit": true,
+      "keywordHit": false
+    },
+    {
+      "id": "g04",
+      "split": "test",
+      "type": "global",
+      "question": "三个版本的回放分别能存多久、能不能下载？",
+      "answerable": true,
+      "status": "answered",
+      "mode": "llm",
+      "answer": "个人版的云端回放保存 90 天，专业版保存 365 天，机构版可以永久保存。专业版和机构版支持下载回放为 MP4 文件，个人版仅支持在线观看。",
+      "sentences": [
+        {
+          "text": "个人版的云端回放保存 90 天，专业版保存 365 天，机构版可以永久保存。",
+          "citations": [
+            {
+              "chunkId": "howto-recording#2",
+              "docId": "howto-recording",
+              "quote": "个人版的云端回放保存 90 天，专业版保存 365 天，机构版可以永久保存。"
+            }
+          ]
+        },
+        {
+          "text": "专业版和机构版支持下载回放为 MP4 文件，个人版仅支持在线观看。",
+          "citations": [
+            {
+              "chunkId": "howto-recording#3",
+              "docId": "howto-recording",
+              "quote": "专业版和机构版支持下载回放为 MP4 文件，个人版仅支持在线观看。"
+            }
+          ]
+        }
+      ],
+      "retrievedChunks": [
+        "howto-recording#3",
+        "presale-plans#0",
+        "howto-recording#2",
+        "presale-plans#1",
+        "howto-recording#1"
+      ],
+      "correct": true,
+      "cost": {
+        "llmCalls": 1,
+        "llmInputChars": 1181,
+        "judgeCalls": 0,
+        "modelMs": 3680,
+        "latencyMs": 3680
+      },
+      "passage": null,
+      "support": null,
+      "answerP": null,
+      "route": null,
+      "dropped": [],
+      "retrievalHit": true,
+      "citationHit": true,
+      "keywordHit": true
+    },
+    {
+      "id": "g05",
+      "split": "test",
+      "type": "global",
+      "question": "办理哪些业务需要等若干个工作日？",
+      "answerable": true,
+      "status": "answered",
+      "mode": "llm",
+      "answer": "更换绑定手机号需要 2 个工作日。开具增值税专用发票需要 5 个工作日内发送电子发票。",
+      "sentences": [
+        {
+          "text": "更换绑定手机号需要 2 个工作日。",
+          "citations": [
+            {
+              "chunkId": "aftersale-account#0",
+              "docId": "aftersale-account",
+              "quote": "审核时间为 2 个工作日。"
+            }
+          ]
+        },
+        {
+          "text": "开具增值税专用发票需要 5 个工作日内发送电子发票。",
+          "citations": [
+            {
+              "chunkId": "presale-trial#2",
+              "docId": "presale-trial",
+              "quote": "提交后 5 个工作日内发送电子发票到预留邮箱。"
+            }
+          ]
+        }
+      ],
+      "retrievedChunks": [
+        "aftersale-refund#2",
+        "aftersale-account#0",
+        "presale-trial#1",
+        "howto-schedule#0",
+        "presale-trial#2"
+      ],
+      "correct": false,
+      "cost": {
+        "llmCalls": 1,
+        "llmInputChars": 1175,
+        "judgeCalls": 0,
+        "modelMs": 2287,
+        "latencyMs": 2288
+      },
+      "passage": null,
+      "support": null,
+      "answerP": null,
+      "route": null,
+      "dropped": [],
+      "retrievalHit": true,
+      "citationHit": true,
+      "keywordHit": false
+    },
+    {
+      "id": "g06",
+      "split": "test",
+      "type": "global",
+      "question": "账号在哪些情况下会被冻结或者降级？",
+      "answerable": true,
+      "status": "answered",
+      "mode": "llm",
+      "answer": "账号在 24 小时内连续 10 次输入错误密码时会被临时冻结 1 小时。账号在短时间内从多个异地登录时会被冻结并发送短信提醒。账号到期后未续费会进入 15 天宽限期，宽限期结束后降级为免费体验状态。退款完成后，账号立即降级为免费体验状态。",
+      "sentences": [
+        {
+          "text": "账号在 24 小时内连续 10 次输入错误密码时会被临时冻结 1 小时。",
+          "citations": [
+            {
+              "chunkId": "aftersale-account#2",
+              "docId": "aftersale-account",
+              "quote": "同一账号 24 小时内连续 10 次输入错误密码，会被临时冻结 1 小时"
+            }
+          ]
+        },
+        {
+          "text": "账号在短时间内从多个异地登录时会被冻结并发送短信提醒。",
+          "citations": [
+            {
+              "chunkId": "aftersale-account#2",
+              "docId": "aftersale-account",
+              "quote": "如果系统检测到账号在短时间内从多个异地登录，会冻结账号并发送短信提醒"
+            }
+          ]
+        },
+        {
+          "text": "账号到期后未续费会进入 15 天宽限期，宽限期结束后降级为免费体验状态。",
+          "citations": [
+            {
+              "chunkId": "presale-plans#1",
+              "docId": "presale-plans",
+              "quote": "到期后账号进入 15 天宽限期，宽限期内可以正常登录和查看回放，但不能创建新课程。宽限期结束仍未续费，账号降级为免费体验状态"
+            }
+          ]
+        },
+        {
+          "text": "退款完成后，账号立即降级为免费体验状态。",
+          "citations": [
+            {
+              "chunkId": "aftersale-refund#2",
+              "docId": "aftersale-refund",
+              "quote": "退款完成后，账号立即降级为免费体验状态"
+            }
+          ]
+        }
+      ],
+      "retrievedChunks": [
+        "aftersale-account#2",
+        "presale-plans#1",
+        "aftersale-account#3",
+        "aftersale-refund#2",
+        "presale-plans#2"
+      ],
+      "correct": true,
+      "cost": {
+        "llmCalls": 1,
+        "llmInputChars": 1203,
+        "judgeCalls": 0,
+        "modelMs": 6550,
+        "latencyMs": 6552
+      },
+      "passage": null,
+      "support": null,
+      "answerP": null,
+      "route": null,
+      "dropped": [],
+      "retrievalHit": true,
+      "citationHit": true,
+      "keywordHit": true
+    },
+    {
+      "id": "g07",
+      "split": "test",
+      "type": "global",
+      "question": "机构版和专业版主要有哪些区别？",
+      "answerable": true,
+      "status": "answered",
+      "mode": "llm",
+      "answer": "机构版适合学校与大型培训机构，上台人数与旁听人数可按需定制，提供独立域名、单点登录和专属客户成功经理，价格需要联系销售报价。专业版适合小型培训团队，单个教室最多支持 12 人同时上台、200 人旁听，云端存储空间 200GB，支持 5 个子账号，价格为每年 4800 元。",
+      "sentences": [
+        {
+          "text": "机构版适合学校与大型培训机构，上台人数与旁听人数可按需定制，提供独立域名、单点登录和专属客户成功经理，价格需要联系销售报价。",
+          "citations": [
+            {
+              "chunkId": "presale-plans#0",
+              "docId": "presale-plans",
+              "quote": "机构版适合学校与大型培训机构，上台人数与旁听人数可按需定制，提供独立域名、单点登录和专属客户成功经理，价格需要联系销售报价。"
+            }
+          ]
+        },
+        {
+          "text": "专业版适合小型培训团队，单个教室最多支持 12 人同时上台、200 人旁听，云端存储空间 200GB，支持 5 个子账号，价格为每年 4800 元。",
+          "citations": [
+            {
+              "chunkId": "presale-plans#0",
+              "docId": "presale-plans",
+              "quote": "专业版适合小型培训团队，单个教室最多支持 12 人同时上台、200 人旁听，云端存储空间 200GB，支持 5 个子账号，价格为每年 4800 元。"
+            }
+          ]
+        }
+      ],
+      "retrievedChunks": [
+        "presale-plans#0",
+        "aftersale-account#3",
+        "howto-recording#3",
+        "presale-plans#2",
+        "presale-trial#1"
+      ],
+      "correct": false,
+      "cost": {
+        "llmCalls": 1,
+        "llmInputChars": 1280,
+        "judgeCalls": 0,
+        "modelMs": 6127,
+        "latencyMs": 6128
+      },
+      "passage": null,
+      "support": null,
+      "answerP": null,
+      "route": null,
+      "dropped": [],
+      "retrievalHit": true,
+      "citationHit": true,
+      "keywordHit": false
     }
   ]
 }

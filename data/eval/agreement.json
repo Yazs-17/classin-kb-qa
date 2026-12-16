@@ -5,18 +5,18 @@
     "claude-B"
   ],
   "answer": {
-    "n": 194,
-    "kappaStrict": 0.7832829543961098,
-    "kappaLenient": 0.8238580807375332,
-    "agreementLenient": 0.9329896907216495,
+    "n": 285,
+    "kappaStrict": 0.7361739268428151,
+    "kappaLenient": 0.7042716319824754,
+    "agreementLenient": 0.8736842105263158,
     "confusion": [
       [
-        138,
-        4
+        180,
+        7
       ],
       [
-        9,
-        43
+        29,
+        69
       ]
     ]
   },
