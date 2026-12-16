@@ -283,6 +283,7 @@
 {"tid":"a283","label":"wrong","note":"同a269，“多支持12人/200人/200GB”差值错误；漏分组讨论","annotator":"claude-A"}
 {"tid":"a284","label":"correct","note":"分组讨论和下载回放","annotator":"claude-A"}
 {"tid":"a285","label":"partial","note":"漏异地登录冻结","annotator":"claude-A"}
+{"tid":"a286","label":"correct","note":"支持5个子账号的是专业版（presale-plans 版本对比；aftersale-account 子账号管理：专业版最多5个，机构版不限），专业版单个教室最多12人同时上台（presale-plans、howto-interaction 一致），回答数字正确；未点明版本名但不影响结论","annotator":"claude-A"}
 {"tid":"p001","label":"no","note":"机构版退款段，与换手机号无关","annotator":"claude-A"}
 {"tid":"p002","label":"no","note":"课件段，与退款手续费无关","annotator":"claude-A"}
 {"tid":"p003","label":"no","note":"免费试用段，未涉及付费方式","annotator":"claude-A"}

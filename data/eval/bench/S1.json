@@ -724,7 +724,7 @@
         "llmInputChars": 1103,
         "judgeCalls": 18,
         "modelMs": 4416,
-        "latencyMs": 4417
+        "latencyMs": 4416
       },
       "passage": [
         {
@@ -940,7 +940,7 @@
         "llmInputChars": 663,
         "judgeCalls": 9,
         "modelMs": 2769,
-        "latencyMs": 2770
+        "latencyMs": 2769
       },
       "passage": [
         {
@@ -2908,7 +2908,7 @@
         "llmInputChars": 1190,
         "judgeCalls": 15,
         "modelMs": 3654,
-        "latencyMs": 3655
+        "latencyMs": 3654
       },
       "passage": [
         {
@@ -3252,7 +3252,7 @@
         "llmInputChars": 1033,
         "judgeCalls": 12,
         "modelMs": 4261,
-        "latencyMs": 4261
+        "latencyMs": 4262
       },
       "passage": [
         {
@@ -5029,7 +5029,7 @@
         "llmInputChars": 1177,
         "judgeCalls": 8,
         "modelMs": 3989,
-        "latencyMs": 3989
+        "latencyMs": 3990
       },
       "passage": [
         {
@@ -5481,7 +5481,7 @@
         "llmInputChars": 1229,
         "judgeCalls": 18,
         "modelMs": 4988,
-        "latencyMs": 4989
+        "latencyMs": 4988
       },
       "passage": [
         {
@@ -6792,7 +6792,7 @@
         "llmInputChars": 647,
         "judgeCalls": 15,
         "modelMs": 4866,
-        "latencyMs": 4867
+        "latencyMs": 4866
       },
       "passage": [
         {
@@ -7229,7 +7229,7 @@
         "llmInputChars": 1292,
         "judgeCalls": 18,
         "modelMs": 6986,
-        "latencyMs": 6987
+        "latencyMs": 6986
       },
       "passage": [
         {
@@ -7358,7 +7358,7 @@
         "llmInputChars": 1237,
         "judgeCalls": 17,
         "modelMs": 5449,
-        "latencyMs": 5450
+        "latencyMs": 5449
       },
       "passage": [
         {
@@ -7662,16 +7662,16 @@
       "question": "能建 5 个子账号的那个版本，一个教室最多几个人同时上台？",
       "answerable": true,
       "status": "answered",
-      "mode": "extractive",
-      "answer": "专业版适合小型培训团队，单个教室最多支持 12 人同时上台、200 人旁听，云端存储空间 200GB，支持 5 个子账号，价格为每年 4800 元。",
+      "mode": "llm",
+      "answer": "能建 5 个子账号的那个版本，一个教室最多支持 12 人同时上台。",
       "sentences": [
         {
-          "text": "专业版适合小型培训团队，单个教室最多支持 12 人同时上台、200 人旁听，云端存储空间 200GB，支持 5 个子账号，价格为每年 4800 元。",
+          "text": "能建 5 个子账号的那个版本，一个教室最多支持 12 人同时上台。",
           "citations": [
             {
               "chunkId": "presale-plans#0",
               "docId": "presale-plans",
-              "quote": "专业版适合小型培训团队，单个教室最多支持 12 人同时上台、200 人旁听，云端存储空间 200GB，支持 5 个子账号，价格为每年 4800 元。"
+              "quote": "专业版适合小型培训团队，单个教室最多支持 12 人同时上台、200 人旁听，云端存储空间 200GB，支持 5 个子账号"
             }
           ]
         }
@@ -7685,11 +7685,11 @@
       ],
       "correct": true,
       "cost": {
-        "llmCalls": 0,
-        "llmInputChars": 0,
-        "judgeCalls": 17,
-        "modelMs": 4504,
-        "latencyMs": 384543
+        "llmCalls": 1,
+        "llmInputChars": 1287,
+        "judgeCalls": 18,
+        "modelMs": 12744,
+        "latencyMs": 12745
       },
       "passage": [
         {
@@ -7757,8 +7757,22 @@
           "p": 0
         }
       ],
-      "support": null,
-      "answerP": 0.977,
+      "support": [
+        {
+          "sentence": "能建 5 个子账号的那个版本，一个教室最多支持 12 人同时上台。",
+          "chunkIds": [
+            "presale-plans#0"
+          ],
+          "label": "supports",
+          "probs": {
+            "supports": 0.9999999988476197,
+            "contradicts": 1.1521176765348026e-9,
+            "says_nothing": 2.625767331977469e-13
+          },
+          "kept": true
+        }
+      ],
+      "answerP": 1,
       "route": null,
       "dropped": [],
       "retrievalHit": true,
@@ -7809,7 +7823,7 @@
         "llmInputChars": 1331,
         "judgeCalls": 16,
         "modelMs": 6042,
-        "latencyMs": 6043
+        "latencyMs": 6044
       },
       "passage": [
         {
@@ -7934,7 +7948,7 @@
         "llmInputChars": 1161,
         "judgeCalls": 15,
         "modelMs": 5167,
-        "latencyMs": 5168
+        "latencyMs": 5167
       },
       "passage": [
         {
@@ -8051,7 +8065,7 @@
         "llmInputChars": 1178,
         "judgeCalls": 18,
         "modelMs": 6022,
-        "latencyMs": 6024
+        "latencyMs": 6023
       },
       "passage": [
         {
@@ -8590,7 +8604,7 @@
         "llmInputChars": 1348,
         "judgeCalls": 16,
         "modelMs": 5159,
-        "latencyMs": 5160
+        "latencyMs": 5159
       },
       "passage": [
         {
@@ -9158,7 +9172,7 @@
         "llmInputChars": 1220,
         "judgeCalls": 19,
         "modelMs": 6487,
-        "latencyMs": 6488
+        "latencyMs": 6487
       },
       "passage": [
         {
@@ -9726,7 +9740,7 @@
         "llmInputChars": 1314,
         "judgeCalls": 19,
         "modelMs": 9273,
-        "latencyMs": 9273
+        "latencyMs": 9274
       },
       "passage": [
         {

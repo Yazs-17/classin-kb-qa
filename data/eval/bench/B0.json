@@ -120,7 +120,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 2
       },
       "passage": null,
       "support": null,
@@ -208,7 +208,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 3
+        "latencyMs": 2
       },
       "passage": null,
       "support": null,
@@ -263,7 +263,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 2
       },
       "passage": null,
       "support": null,
@@ -395,7 +395,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       "passage": null,
       "support": null,
@@ -485,7 +485,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 2
       },
       "passage": null,
       "support": null,
@@ -520,7 +520,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 2
+        "latencyMs": 1
       },
       "passage": null,
       "support": null,
@@ -565,7 +565,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 3
       },
       "passage": null,
       "support": null,
@@ -610,7 +610,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 2
+        "latencyMs": 1
       },
       "passage": null,
       "support": null,
@@ -655,7 +655,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 0
+        "latencyMs": 2
       },
       "passage": null,
       "support": null,
@@ -833,7 +833,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 2
       },
       "passage": null,
       "support": null,
@@ -1058,7 +1058,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -1318,7 +1318,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -1351,7 +1351,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       "passage": null,
       "support": null,
@@ -1386,7 +1386,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -1428,7 +1428,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -1495,7 +1495,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       "passage": null,
       "support": null,
@@ -1557,7 +1557,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -1650,7 +1650,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       "passage": null,
       "support": null,
@@ -1708,7 +1708,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       "passage": null,
       "support": null,
@@ -1740,7 +1740,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -1772,7 +1772,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 0
+        "latencyMs": 2
       },
       "passage": null,
       "support": null,
@@ -1804,7 +1804,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -1836,7 +1836,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 2
       },
       "passage": null,
       "support": null,
@@ -1867,7 +1867,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -1900,7 +1900,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       "passage": null,
       "support": null,
@@ -1970,7 +1970,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -2005,7 +2005,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       "passage": null,
       "support": null,
@@ -2040,7 +2040,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       "passage": null,
       "support": null,
@@ -2108,7 +2108,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -2141,7 +2141,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       "passage": null,
       "support": null,
@@ -2176,7 +2176,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -2246,7 +2246,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -2371,7 +2371,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -2406,7 +2406,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       "passage": null,
       "support": null,
@@ -2441,7 +2441,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -2486,7 +2486,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -2521,7 +2521,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       "passage": null,
       "support": null,
@@ -2566,7 +2566,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -2710,7 +2710,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 2
+        "latencyMs": 1
       },
       "passage": null,
       "support": null,
@@ -2752,7 +2752,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -2858,7 +2858,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 2
+        "latencyMs": 1
       },
       "passage": null,
       "support": null,
@@ -2916,7 +2916,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 2
+        "latencyMs": 1
       },
       "passage": null,
       "support": null,
@@ -2986,7 +2986,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -3316,7 +3316,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 2
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -3351,7 +3351,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 2
+        "latencyMs": 1
       },
       "passage": null,
       "support": null,
@@ -3421,7 +3421,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 2
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -3511,7 +3511,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       "passage": null,
       "support": null,
@@ -3556,7 +3556,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -3626,7 +3626,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       "passage": null,
       "support": null,
@@ -3661,7 +3661,7 @@
         "llmInputChars": 0,
         "judgeCalls": 0,
         "modelMs": 0,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       "passage": null,
       "support": null,

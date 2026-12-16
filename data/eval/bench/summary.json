@@ -82,7 +82,7 @@
         "wrongAnswerRate": 53.8,
         "cost": {
           "latencyP50": 1,
-          "latencyP95": 2,
+          "latencyP95": 1,
           "latencyMean": 1,
           "llmCallsPerQ": 0,
           "judgeCallsPerQ": 0,
@@ -111,9 +111,9 @@
         },
         "wrongAnswerRate": 23.1,
         "cost": {
-          "latencyP50": 91,
-          "latencyP95": 138,
-          "latencyMean": 92,
+          "latencyP50": 55,
+          "latencyP95": 66,
+          "latencyMean": 78,
           "llmCallsPerQ": 0,
           "judgeCallsPerQ": 0,
           "llmInputCharsPerQ": 0
@@ -138,9 +138,9 @@
         },
         "wrongAnswerRate": 7.7,
         "cost": {
-          "latencyP50": 82,
-          "latencyP95": 138,
-          "latencyMean": 84,
+          "latencyP50": 54,
+          "latencyP95": 63,
+          "latencyMean": 103,
           "llmCallsPerQ": 0,
           "judgeCallsPerQ": 0,
           "llmInputCharsPerQ": 0
@@ -165,9 +165,9 @@
         },
         "wrongAnswerRate": 53.8,
         "cost": {
-          "latencyP50": 96,
-          "latencyP95": 135,
-          "latencyMean": 100,
+          "latencyP50": 56,
+          "latencyP95": 66,
+          "latencyMean": 57,
           "llmCallsPerQ": 0,
           "judgeCallsPerQ": 0,
           "llmInputCharsPerQ": 0
@@ -196,7 +196,7 @@
         "wrongAnswerRate": 18.1,
         "cost": {
           "latencyP50": 1861,
-          "latencyP95": 3821,
+          "latencyP95": 3822,
           "latencyMean": 1893,
           "llmCallsPerQ": 0.93,
           "judgeCallsPerQ": 0,
@@ -249,7 +249,7 @@
         },
         "wrongAnswerRate": 25,
         "cost": {
-          "latencyP50": 2000,
+          "latencyP50": 2001,
           "latencyP95": 4094,
           "latencyMean": 2174,
           "llmCallsPerQ": 0.94,
@@ -279,8 +279,8 @@
         },
         "wrongAnswerRate": 13,
         "cost": {
-          "latencyP50": 2201,
-          "latencyP95": 4401,
+          "latencyP50": 2200,
+          "latencyP95": 4400,
           "latencyMean": 2415,
           "llmCallsPerQ": 0,
           "judgeCallsPerQ": 17.4,
@@ -306,8 +306,8 @@
         },
         "wrongAnswerRate": 3.1,
         "cost": {
-          "latencyP50": 1852,
-          "latencyP95": 2891,
+          "latencyP50": 1853,
+          "latencyP95": 2889,
           "latencyMean": 1907,
           "llmCallsPerQ": 0,
           "judgeCallsPerQ": 15.6,
@@ -333,7 +333,7 @@
         },
         "wrongAnswerRate": 21.6,
         "cost": {
-          "latencyP50": 2925,
+          "latencyP50": 2924,
           "latencyP95": 4497,
           "latencyMean": 2853,
           "llmCallsPerQ": 0,
@@ -363,7 +363,7 @@
         },
         "wrongAnswerRate": 15.5,
         "cost": {
-          "latencyP50": 2860,
+          "latencyP50": 2859,
           "latencyP95": 7237,
           "latencyMean": 3072,
           "llmCallsPerQ": 0.88,
@@ -390,8 +390,8 @@
         },
         "wrongAnswerRate": 0,
         "cost": {
-          "latencyP50": 2678,
-          "latencyP95": 3718,
+          "latencyP50": 2677,
+          "latencyP95": 3719,
           "latencyMean": 2513,
           "llmCallsPerQ": 0.8,
           "judgeCallsPerQ": 8,
@@ -418,7 +418,7 @@
         "wrongAnswerRate": 27.5,
         "cost": {
           "latencyP50": 3516,
-          "latencyP95": 7717,
+          "latencyP95": 7718,
           "latencyMean": 3555,
           "llmCallsPerQ": 0.96,
           "judgeCallsPerQ": 8,
@@ -448,7 +448,7 @@
         "wrongAnswerRate": 9.8,
         "cost": {
           "latencyP50": 3088,
-          "latencyP95": 7892,
+          "latencyP95": 7891,
           "latencyMean": 3291,
           "llmCallsPerQ": 0.88,
           "judgeCallsPerQ": 9.6,
@@ -474,7 +474,7 @@
         },
         "wrongAnswerRate": 0,
         "cost": {
-          "latencyP50": 2881,
+          "latencyP50": 2880,
           "latencyP95": 4038,
           "latencyMean": 2695,
           "llmCallsPerQ": 0.8,
@@ -501,7 +501,7 @@
         },
         "wrongAnswerRate": 20,
         "cost": {
-          "latencyP50": 3679,
+          "latencyP50": 3680,
           "latencyP95": 8379,
           "latencyMean": 3805,
           "llmCallsPerQ": 0.96,
@@ -558,7 +558,7 @@
         },
         "wrongAnswerRate": 3.4,
         "cost": {
-          "latencyP50": 2793,
+          "latencyP50": 2794,
           "latencyP95": 3990,
           "latencyMean": 2708,
           "llmCallsPerQ": 0.82,
@@ -585,8 +585,8 @@
         },
         "wrongAnswerRate": 17.9,
         "cost": {
-          "latencyP50": 3109,
-          "latencyP95": 6157,
+          "latencyP50": 3108,
+          "latencyP95": 6156,
           "latencyMean": 3466,
           "llmCallsPerQ": 0.94,
           "judgeCallsPerQ": 10.1,
@@ -615,12 +615,12 @@
         },
         "wrongAnswerRate": 11.5,
         "cost": {
-          "latencyP50": 3989,
-          "latencyP95": 9273,
-          "latencyMean": 8186,
-          "llmCallsPerQ": 0.86,
+          "latencyP50": 3990,
+          "latencyP95": 9274,
+          "latencyMean": 4272,
+          "llmCallsPerQ": 0.87,
           "judgeCallsPerQ": 13.6,
-          "llmInputCharsPerQ": 1006
+          "llmInputCharsPerQ": 1020
         },
         "droppedByRules": 9,
         "droppedByJudge": 3
@@ -671,10 +671,10 @@
         "cost": {
           "latencyP50": 4846,
           "latencyP95": 9708,
-          "latencyMean": 12218,
-          "llmCallsPerQ": 0.92,
-          "judgeCallsPerQ": 14.5,
-          "llmInputCharsPerQ": 1102
+          "latencyMean": 4928,
+          "llmCallsPerQ": 0.94,
+          "judgeCallsPerQ": 14.6,
+          "llmInputCharsPerQ": 1127
         },
         "droppedByRules": 8,
         "droppedByJudge": 3
@@ -699,8 +699,8 @@
         },
         "wrongAnswerRate": 14.5,
         "cost": {
-          "latencyP50": 2204,
-          "latencyP95": 4615,
+          "latencyP50": 2205,
+          "latencyP95": 4616,
           "latencyMean": 2388,
           "llmCallsPerQ": 1.94,
           "judgeCallsPerQ": 0,
@@ -726,8 +726,8 @@
         },
         "wrongAnswerRate": 3.3,
         "cost": {
-          "latencyP50": 1989,
-          "latencyP95": 3109,
+          "latencyP50": 1990,
+          "latencyP95": 3110,
           "latencyMean": 2009,
           "llmCallsPerQ": 1.91,
           "judgeCallsPerQ": 0,

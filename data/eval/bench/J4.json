@@ -69,7 +69,7 @@
         "llmInputChars": 777,
         "judgeCalls": 9,
         "modelMs": 2952,
-        "latencyMs": 2953
+        "latencyMs": 2952
       },
       "passage": [
         {
@@ -156,7 +156,7 @@
         "llmInputChars": 751,
         "judgeCalls": 11,
         "modelMs": 2617,
-        "latencyMs": 2618
+        "latencyMs": 2617
       },
       "passage": [
         {
@@ -414,7 +414,7 @@
         "llmInputChars": 1209,
         "judgeCalls": 9,
         "modelMs": 3566,
-        "latencyMs": 3566
+        "latencyMs": 3567
       },
       "passage": [
         {
@@ -501,7 +501,7 @@
         "llmInputChars": 700,
         "judgeCalls": 9,
         "modelMs": 3233,
-        "latencyMs": 3234
+        "latencyMs": 3233
       },
       "passage": [
         {
@@ -588,7 +588,7 @@
         "llmInputChars": 840,
         "judgeCalls": 9,
         "modelMs": 3220,
-        "latencyMs": 3220
+        "latencyMs": 3221
       },
       "passage": [
         {
@@ -762,7 +762,7 @@
         "llmInputChars": 802,
         "judgeCalls": 9,
         "modelMs": 3053,
-        "latencyMs": 3053
+        "latencyMs": 3054
       },
       "passage": [
         {
@@ -1031,7 +1031,7 @@
         "llmInputChars": 820,
         "judgeCalls": 11,
         "modelMs": 3003,
-        "latencyMs": 3004
+        "latencyMs": 3003
       },
       "passage": [
         {
@@ -1126,7 +1126,7 @@
         "llmInputChars": 987,
         "judgeCalls": 11,
         "modelMs": 3356,
-        "latencyMs": 3357
+        "latencyMs": 3356
       },
       "passage": [
         {
@@ -1411,7 +1411,7 @@
         "llmInputChars": 668,
         "judgeCalls": 11,
         "modelMs": 3540,
-        "latencyMs": 3540
+        "latencyMs": 3541
       },
       "passage": [
         {
@@ -1601,7 +1601,7 @@
         "llmInputChars": 667,
         "judgeCalls": 11,
         "modelMs": 2748,
-        "latencyMs": 2748
+        "latencyMs": 2749
       },
       "passage": [
         {
@@ -1767,7 +1767,7 @@
         "llmInputChars": 647,
         "judgeCalls": 11,
         "modelMs": 2837,
-        "latencyMs": 2838
+        "latencyMs": 2837
       },
       "passage": [
         {
@@ -2436,7 +2436,7 @@
         "llmInputChars": 664,
         "judgeCalls": 11,
         "modelMs": 2488,
-        "latencyMs": 2489
+        "latencyMs": 2488
       },
       "passage": [
         {
@@ -2531,7 +2531,7 @@
         "llmInputChars": 807,
         "judgeCalls": 11,
         "modelMs": 2793,
-        "latencyMs": 2793
+        "latencyMs": 2794
       },
       "passage": [
         {
@@ -2626,7 +2626,7 @@
         "llmInputChars": 894,
         "judgeCalls": 11,
         "modelMs": 3691,
-        "latencyMs": 3691
+        "latencyMs": 3692
       },
       "passage": [
         {
@@ -2996,7 +2996,7 @@
         "llmInputChars": 699,
         "judgeCalls": 17,
         "modelMs": 2693,
-        "latencyMs": 2695
+        "latencyMs": 2693
       },
       "passage": [
         {
@@ -3132,7 +3132,7 @@
         "llmInputChars": 0,
         "judgeCalls": 17,
         "modelMs": 2323,
-        "latencyMs": 2324
+        "latencyMs": 2323
       },
       "passage": [
         {
@@ -3229,7 +3229,7 @@
         "llmInputChars": 0,
         "judgeCalls": 17,
         "modelMs": 2372,
-        "latencyMs": 2373
+        "latencyMs": 2372
       },
       "passage": [
         {
@@ -3433,7 +3433,7 @@
         "llmInputChars": 668,
         "judgeCalls": 7,
         "modelMs": 1148,
-        "latencyMs": 1149
+        "latencyMs": 1148
       },
       "passage": [
         {
@@ -3650,7 +3650,7 @@
         "llmInputChars": 0,
         "judgeCalls": 9,
         "modelMs": 1312,
-        "latencyMs": 1312
+        "latencyMs": 1313
       },
       "passage": [
         {
@@ -3728,7 +3728,7 @@
         "llmInputChars": 1075,
         "judgeCalls": 9,
         "modelMs": 3108,
-        "latencyMs": 3109
+        "latencyMs": 3108
       },
       "passage": [
         {
@@ -3910,7 +3910,7 @@
         "llmInputChars": 712,
         "judgeCalls": 11,
         "modelMs": 4165,
-        "latencyMs": 4166
+        "latencyMs": 4165
       },
       "passage": [
         {
@@ -4100,7 +4100,7 @@
         "llmInputChars": 833,
         "judgeCalls": 11,
         "modelMs": 3409,
-        "latencyMs": 3409
+        "latencyMs": 3410
       },
       "passage": [
         {
@@ -4453,7 +4453,7 @@
         "llmInputChars": 970,
         "judgeCalls": 9,
         "modelMs": 3072,
-        "latencyMs": 3073
+        "latencyMs": 3072
       },
       "passage": [
         {
@@ -4730,7 +4730,7 @@
         "llmInputChars": 635,
         "judgeCalls": 11,
         "modelMs": 2594,
-        "latencyMs": 2595
+        "latencyMs": 2594
       },
       "passage": [
         {
@@ -4825,7 +4825,7 @@
         "llmInputChars": 749,
         "judgeCalls": 11,
         "modelMs": 2963,
-        "latencyMs": 2963
+        "latencyMs": 2964
       },
       "passage": [
         {
@@ -5090,7 +5090,7 @@
         "llmInputChars": 631,
         "judgeCalls": 9,
         "modelMs": 1665,
-        "latencyMs": 1665
+        "latencyMs": 1666
       },
       "passage": [
         {
@@ -5623,7 +5623,7 @@
         "llmInputChars": 1367,
         "judgeCalls": 9,
         "modelMs": 1782,
-        "latencyMs": 1782
+        "latencyMs": 1783
       },
       "passage": [
         {
@@ -6248,7 +6248,7 @@
         "llmInputChars": 1332,
         "judgeCalls": 11,
         "modelMs": 5382,
-        "latencyMs": 5383
+        "latencyMs": 5382
       },
       "passage": [
         {
@@ -6448,7 +6448,7 @@
         "llmInputChars": 1280,
         "judgeCalls": 11,
         "modelMs": 5970,
-        "latencyMs": 5972
+        "latencyMs": 5971
       },
       "passage": [
         {
@@ -6544,7 +6544,7 @@
         "llmInputChars": 911,
         "judgeCalls": 19,
         "modelMs": 6155,
-        "latencyMs": 6157
+        "latencyMs": 6156
       },
       "passage": [
         {
@@ -6649,7 +6649,7 @@
         "llmInputChars": 1189,
         "judgeCalls": 12,
         "modelMs": 4657,
-        "latencyMs": 4658
+        "latencyMs": 4657
       },
       "passage": [
         {
@@ -6757,7 +6757,7 @@
         "llmInputChars": 895,
         "judgeCalls": 11,
         "modelMs": 3831,
-        "latencyMs": 3832
+        "latencyMs": 3831
       },
       "passage": [
         {
@@ -6915,7 +6915,7 @@
         "llmInputChars": 869,
         "judgeCalls": 11,
         "modelMs": 4198,
-        "latencyMs": 4199
+        "latencyMs": 4198
       },
       "passage": [
         {
@@ -7000,7 +7000,7 @@
         "llmInputChars": 962,
         "judgeCalls": 8,
         "modelMs": 3844,
-        "latencyMs": 3846
+        "latencyMs": 3844
       },
       "passage": [
         {
@@ -7172,7 +7172,7 @@
         "llmInputChars": 1089,
         "judgeCalls": 7,
         "modelMs": 3875,
-        "latencyMs": 3876
+        "latencyMs": 3875
       },
       "passage": [
         {
@@ -7240,7 +7240,7 @@
         "llmInputChars": 785,
         "judgeCalls": 8,
         "modelMs": 3885,
-        "latencyMs": 3885
+        "latencyMs": 3886
       },
       "passage": [
         {
@@ -7317,7 +7317,7 @@
         "llmInputChars": 756,
         "judgeCalls": 9,
         "modelMs": 1859,
-        "latencyMs": 1860
+        "latencyMs": 1859
       },
       "passage": [
         {
@@ -7728,7 +7728,7 @@
         "llmInputChars": 728,
         "judgeCalls": 12,
         "modelMs": 5286,
-        "latencyMs": 5287
+        "latencyMs": 5286
       },
       "passage": [
         {
@@ -7888,7 +7888,7 @@
         "llmInputChars": 806,
         "judgeCalls": 13,
         "modelMs": 7911,
-        "latencyMs": 7912
+        "latencyMs": 7911
       },
       "passage": [
         {
@@ -8019,7 +8019,7 @@
         "llmInputChars": 1216,
         "judgeCalls": 10,
         "modelMs": 7804,
-        "latencyMs": 7807
+        "latencyMs": 7804
       },
       "passage": [
         {

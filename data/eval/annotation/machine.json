@@ -2632,8 +2632,7 @@
     "autoCorrect": true,
     "produced": [
       "B0",
-      "B1",
-      "S1"
+      "B1"
     ]
   },
   "a200": {
@@ -3235,6 +3234,12 @@
   },
   "a285": {
     "autoCorrect": false,
+    "produced": [
+      "S1"
+    ]
+  },
+  "a286": {
+    "autoCorrect": true,
     "produced": [
       "S1"
     ]
