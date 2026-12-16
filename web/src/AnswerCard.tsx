@@ -5,7 +5,10 @@ import type { SourceTarget } from "./SourcePanel";
 const DOWN_REASONS = ["答案错误", "引用和答案对不上", "答非所问", "知识库有但没答出来"];
 
 const REFUSAL_REASON: Record<string, string> = {
+  out_of_scope: "问题与产品无关",
   retrieval_gate: "检索不到相关内容",
+  passage_gate: "检索到的资料都不能回答问题",
+  answer_gate: "回答没有答到问题的点上",
   model_insufficient: "资料不足以回答",
   verification_failed: "引用校验未通过",
   generation_error: "生成失败",
@@ -76,7 +79,7 @@ export function AnswerCard({
       <div className="card-head">
         <span className={`badge badge-${result.status}`}>{STATUS_TEXT[result.status]}</span>
         <span className="muted small">
-          {result.mode === "llm" ? "大模型生成 · 已逐句校验引用" : "离线模式 · 直接摘录原文"}
+          {result.mode === "llm" ? "大模型生成 · 已逐句校验引用" : result.mode === "judge" ? "判断模型摘录原文" : "离线模式 · 直接摘录原文"}
         </span>
       </div>
 

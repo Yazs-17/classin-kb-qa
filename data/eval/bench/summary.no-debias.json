@@ -1,0 +1,683 @@
+{
+  "env": {
+    "生成模型": "qwen3:8b（http://localhost:11434/v1）",
+    "向量模型": "bge-m3-cpu",
+    "判断模型": "logprob:qwen3:8b",
+    "评测题数": "74",
+    "阈值": "poolK=8 τ段落=0.5 τ抽取=0.5 τ支持=0.5 τ答题=0.3 τ无关=0.8 τ类别=0.9"
+  },
+  "summary": {
+    "B0": {
+      "name": "BM25 + 抽取",
+      "all": {
+        "n": 74,
+        "accuracy": 59.5,
+        "answerable": {
+          "n": 54,
+          "retrievalHitAt5": 98.1,
+          "answerRate": 55.6,
+          "correct": 50,
+          "falseRefusal": 44.4
+        },
+        "unanswerable": {
+          "n": 20,
+          "refusalRate": 85,
+          "hallucination": 15
+        },
+        "wrongAnswerRate": 18.2,
+        "cost": {
+          "latencyP50": 1,
+          "latencyP95": 2,
+          "latencyMean": 1,
+          "llmCallsPerQ": 0,
+          "judgeCallsPerQ": 0,
+          "llmInputCharsPerQ": 0
+        },
+        "droppedByRules": 0,
+        "droppedByJudge": 0
+      },
+      "dev": {
+        "n": 44,
+        "accuracy": 81.8,
+        "answerable": {
+          "n": 32,
+          "retrievalHitAt5": 100,
+          "answerRate": 81.3,
+          "correct": 75,
+          "falseRefusal": 18.8
+        },
+        "unanswerable": {
+          "n": 12,
+          "refusalRate": 100,
+          "hallucination": 0
+        },
+        "wrongAnswerRate": 7.7,
+        "cost": {
+          "latencyP50": 1,
+          "latencyP95": 2,
+          "latencyMean": 1,
+          "llmCallsPerQ": 0,
+          "judgeCallsPerQ": 0,
+          "llmInputCharsPerQ": 0
+        },
+        "droppedByRules": 0,
+        "droppedByJudge": 0
+      },
+      "test": {
+        "n": 30,
+        "accuracy": 26.7,
+        "answerable": {
+          "n": 22,
+          "retrievalHitAt5": 95.5,
+          "answerRate": 18.2,
+          "correct": 13.6,
+          "falseRefusal": 81.8
+        },
+        "unanswerable": {
+          "n": 8,
+          "refusalRate": 62.5,
+          "hallucination": 37.5
+        },
+        "wrongAnswerRate": 57.1,
+        "cost": {
+          "latencyP50": 1,
+          "latencyP95": 2,
+          "latencyMean": 1,
+          "llmCallsPerQ": 0,
+          "judgeCallsPerQ": 0,
+          "llmInputCharsPerQ": 0
+        },
+        "droppedByRules": 0,
+        "droppedByJudge": 0
+      }
+    },
+    "B1": {
+      "name": "混合检索 + 抽取",
+      "all": {
+        "n": 74,
+        "accuracy": 59.5,
+        "answerable": {
+          "n": 54,
+          "retrievalHitAt5": 100,
+          "answerRate": 55.6,
+          "correct": 50,
+          "falseRefusal": 44.4
+        },
+        "unanswerable": {
+          "n": 20,
+          "refusalRate": 85,
+          "hallucination": 15
+        },
+        "wrongAnswerRate": 18.2,
+        "cost": {
+          "latencyP50": 63,
+          "latencyP95": 85,
+          "latencyMean": 112,
+          "llmCallsPerQ": 0,
+          "judgeCallsPerQ": 0,
+          "llmInputCharsPerQ": 0
+        },
+        "droppedByRules": 0,
+        "droppedByJudge": 0
+      },
+      "dev": {
+        "n": 44,
+        "accuracy": 81.8,
+        "answerable": {
+          "n": 32,
+          "retrievalHitAt5": 100,
+          "answerRate": 81.3,
+          "correct": 75,
+          "falseRefusal": 18.8
+        },
+        "unanswerable": {
+          "n": 12,
+          "refusalRate": 100,
+          "hallucination": 0
+        },
+        "wrongAnswerRate": 7.7,
+        "cost": {
+          "latencyP50": 62,
+          "latencyP95": 84,
+          "latencyMean": 141,
+          "llmCallsPerQ": 0,
+          "judgeCallsPerQ": 0,
+          "llmInputCharsPerQ": 0
+        },
+        "droppedByRules": 0,
+        "droppedByJudge": 0
+      },
+      "test": {
+        "n": 30,
+        "accuracy": 26.7,
+        "answerable": {
+          "n": 22,
+          "retrievalHitAt5": 100,
+          "answerRate": 18.2,
+          "correct": 13.6,
+          "falseRefusal": 81.8
+        },
+        "unanswerable": {
+          "n": 8,
+          "refusalRate": 62.5,
+          "hallucination": 37.5
+        },
+        "wrongAnswerRate": 57.1,
+        "cost": {
+          "latencyP50": 66,
+          "latencyP95": 94,
+          "latencyMean": 69,
+          "llmCallsPerQ": 0,
+          "judgeCallsPerQ": 0,
+          "llmInputCharsPerQ": 0
+        },
+        "droppedByRules": 0,
+        "droppedByJudge": 0
+      }
+    },
+    "B2": {
+      "name": "混合检索 + LLM + 规则校验",
+      "all": {
+        "n": 74,
+        "accuracy": 86.5,
+        "answerable": {
+          "n": 54,
+          "retrievalHitAt5": 100,
+          "answerRate": 92.6,
+          "correct": 87,
+          "falseRefusal": 7.4
+        },
+        "unanswerable": {
+          "n": 20,
+          "refusalRate": 85,
+          "hallucination": 15
+        },
+        "wrongAnswerRate": 11.3,
+        "cost": {
+          "latencyP50": 1545,
+          "latencyP95": 2892,
+          "latencyMean": 1589,
+          "llmCallsPerQ": 0.91,
+          "judgeCallsPerQ": 0,
+          "llmInputCharsPerQ": 1061
+        },
+        "droppedByRules": 2,
+        "droppedByJudge": 0
+      },
+      "dev": {
+        "n": 44,
+        "accuracy": 93.2,
+        "answerable": {
+          "n": 32,
+          "retrievalHitAt5": 100,
+          "answerRate": 100,
+          "correct": 90.6,
+          "falseRefusal": 0
+        },
+        "unanswerable": {
+          "n": 12,
+          "refusalRate": 100,
+          "hallucination": 0
+        },
+        "wrongAnswerRate": 9.4,
+        "cost": {
+          "latencyP50": 1517,
+          "latencyP95": 2775,
+          "latencyMean": 1567,
+          "llmCallsPerQ": 0.91,
+          "judgeCallsPerQ": 0,
+          "llmInputCharsPerQ": 1050
+        },
+        "droppedByRules": 0,
+        "droppedByJudge": 0
+      },
+      "test": {
+        "n": 30,
+        "accuracy": 76.7,
+        "answerable": {
+          "n": 22,
+          "retrievalHitAt5": 100,
+          "answerRate": 81.8,
+          "correct": 81.8,
+          "falseRefusal": 18.2
+        },
+        "unanswerable": {
+          "n": 8,
+          "refusalRate": 62.5,
+          "hallucination": 37.5
+        },
+        "wrongAnswerRate": 14.3,
+        "cost": {
+          "latencyP50": 1576,
+          "latencyP95": 2892,
+          "latencyMean": 1622,
+          "llmCallsPerQ": 0.9,
+          "judgeCallsPerQ": 0,
+          "llmInputCharsPerQ": 1077
+        },
+        "droppedByRules": 2,
+        "droppedByJudge": 0
+      }
+    },
+    "J1": {
+      "name": "Jev 段落门控 + Jev 抽取",
+      "all": {
+        "n": 74,
+        "accuracy": 90.5,
+        "answerable": {
+          "n": 54,
+          "retrievalHitAt5": 100,
+          "answerRate": 92.6,
+          "correct": 90.7,
+          "falseRefusal": 7.4
+        },
+        "unanswerable": {
+          "n": 20,
+          "refusalRate": 90,
+          "hallucination": 10
+        },
+        "wrongAnswerRate": 5.8,
+        "cost": {
+          "latencyP50": 1658,
+          "latencyP95": 2608,
+          "latencyMean": 1700,
+          "llmCallsPerQ": 0,
+          "judgeCallsPerQ": 15.5,
+          "llmInputCharsPerQ": 0
+        },
+        "droppedByRules": 0,
+        "droppedByJudge": 0
+      },
+      "dev": {
+        "n": 44,
+        "accuracy": 97.7,
+        "answerable": {
+          "n": 32,
+          "retrievalHitAt5": 100,
+          "answerRate": 100,
+          "correct": 96.9,
+          "falseRefusal": 0
+        },
+        "unanswerable": {
+          "n": 12,
+          "refusalRate": 100,
+          "hallucination": 0
+        },
+        "wrongAnswerRate": 3.1,
+        "cost": {
+          "latencyP50": 1602,
+          "latencyP95": 2672,
+          "latencyMean": 1671,
+          "llmCallsPerQ": 0,
+          "judgeCallsPerQ": 15.2,
+          "llmInputCharsPerQ": 0
+        },
+        "droppedByRules": 0,
+        "droppedByJudge": 0
+      },
+      "test": {
+        "n": 30,
+        "accuracy": 80,
+        "answerable": {
+          "n": 22,
+          "retrievalHitAt5": 100,
+          "answerRate": 81.8,
+          "correct": 81.8,
+          "falseRefusal": 18.2
+        },
+        "unanswerable": {
+          "n": 8,
+          "refusalRate": 75,
+          "hallucination": 25
+        },
+        "wrongAnswerRate": 10,
+        "cost": {
+          "latencyP50": 1685,
+          "latencyP95": 2577,
+          "latencyMean": 1744,
+          "llmCallsPerQ": 0,
+          "judgeCallsPerQ": 15.9,
+          "llmInputCharsPerQ": 0
+        },
+        "droppedByRules": 0,
+        "droppedByJudge": 0
+      }
+    },
+    "J2": {
+      "name": "B2 + Jev 段落门控",
+      "all": {
+        "n": 74,
+        "accuracy": 86.5,
+        "answerable": {
+          "n": 54,
+          "retrievalHitAt5": 100,
+          "answerRate": 88.9,
+          "correct": 87,
+          "falseRefusal": 11.1
+        },
+        "unanswerable": {
+          "n": 20,
+          "refusalRate": 85,
+          "hallucination": 15
+        },
+        "wrongAnswerRate": 7.8,
+        "cost": {
+          "latencyP50": 2484,
+          "latencyP95": 3983,
+          "latencyMean": 2429,
+          "llmCallsPerQ": 0.85,
+          "judgeCallsPerQ": 8,
+          "llmInputCharsPerQ": 772
+        },
+        "droppedByRules": 3,
+        "droppedByJudge": 0
+      },
+      "dev": {
+        "n": 44,
+        "accuracy": 97.7,
+        "answerable": {
+          "n": 32,
+          "retrievalHitAt5": 100,
+          "answerRate": 100,
+          "correct": 96.9,
+          "falseRefusal": 0
+        },
+        "unanswerable": {
+          "n": 12,
+          "refusalRate": 100,
+          "hallucination": 0
+        },
+        "wrongAnswerRate": 3.1,
+        "cost": {
+          "latencyP50": 2539,
+          "latencyP95": 3670,
+          "latencyMean": 2443,
+          "llmCallsPerQ": 0.8,
+          "judgeCallsPerQ": 8,
+          "llmInputCharsPerQ": 726
+        },
+        "droppedByRules": 0,
+        "droppedByJudge": 0
+      },
+      "test": {
+        "n": 30,
+        "accuracy": 70,
+        "answerable": {
+          "n": 22,
+          "retrievalHitAt5": 100,
+          "answerRate": 72.7,
+          "correct": 72.7,
+          "falseRefusal": 27.3
+        },
+        "unanswerable": {
+          "n": 8,
+          "refusalRate": 62.5,
+          "hallucination": 37.5
+        },
+        "wrongAnswerRate": 15.8,
+        "cost": {
+          "latencyP50": 2385,
+          "latencyP95": 3983,
+          "latencyMean": 2410,
+          "llmCallsPerQ": 0.93,
+          "judgeCallsPerQ": 8,
+          "llmInputCharsPerQ": 841
+        },
+        "droppedByRules": 3,
+        "droppedByJudge": 0
+      }
+    },
+    "J3": {
+      "name": "J2 + Jev 生成后校验",
+      "all": {
+        "n": 74,
+        "accuracy": 85.1,
+        "answerable": {
+          "n": 54,
+          "retrievalHitAt5": 100,
+          "answerRate": 85.2,
+          "correct": 83.3,
+          "falseRefusal": 14.8
+        },
+        "unanswerable": {
+          "n": 20,
+          "refusalRate": 90,
+          "hallucination": 10
+        },
+        "wrongAnswerRate": 6.3,
+        "cost": {
+          "latencyP50": 2696,
+          "latencyP95": 4216,
+          "latencyMean": 2589,
+          "llmCallsPerQ": 0.85,
+          "judgeCallsPerQ": 9.4,
+          "llmInputCharsPerQ": 772
+        },
+        "droppedByRules": 3,
+        "droppedByJudge": 0
+      },
+      "dev": {
+        "n": 44,
+        "accuracy": 97.7,
+        "answerable": {
+          "n": 32,
+          "retrievalHitAt5": 100,
+          "answerRate": 100,
+          "correct": 96.9,
+          "falseRefusal": 0
+        },
+        "unanswerable": {
+          "n": 12,
+          "refusalRate": 100,
+          "hallucination": 0
+        },
+        "wrongAnswerRate": 3.1,
+        "cost": {
+          "latencyP50": 2767,
+          "latencyP95": 3936,
+          "latencyMean": 2615,
+          "llmCallsPerQ": 0.8,
+          "judgeCallsPerQ": 9.5,
+          "llmInputCharsPerQ": 726
+        },
+        "droppedByRules": 0,
+        "droppedByJudge": 0
+      },
+      "test": {
+        "n": 30,
+        "accuracy": 66.7,
+        "answerable": {
+          "n": 22,
+          "retrievalHitAt5": 100,
+          "answerRate": 63.6,
+          "correct": 63.6,
+          "falseRefusal": 36.4
+        },
+        "unanswerable": {
+          "n": 8,
+          "refusalRate": 75,
+          "hallucination": 25
+        },
+        "wrongAnswerRate": 12.5,
+        "cost": {
+          "latencyP50": 2590,
+          "latencyP95": 4216,
+          "latencyMean": 2550,
+          "llmCallsPerQ": 0.93,
+          "judgeCallsPerQ": 9.3,
+          "llmInputCharsPerQ": 841
+        },
+        "droppedByRules": 3,
+        "droppedByJudge": 0
+      }
+    },
+    "J4": {
+      "name": "J3 + Jev 检索前路由",
+      "all": {
+        "n": 74,
+        "accuracy": 81.1,
+        "answerable": {
+          "n": 54,
+          "retrievalHitAt5": 96.3,
+          "answerRate": 79.6,
+          "correct": 77.8,
+          "falseRefusal": 20.4
+        },
+        "unanswerable": {
+          "n": 20,
+          "refusalRate": 90,
+          "hallucination": 10
+        },
+        "wrongAnswerRate": 6.7,
+        "cost": {
+          "latencyP50": 2743,
+          "latencyP95": 3990,
+          "latencyMean": 2583,
+          "llmCallsPerQ": 0.85,
+          "judgeCallsPerQ": 10.1,
+          "llmInputCharsPerQ": 660
+        },
+        "droppedByRules": 3,
+        "droppedByJudge": 0
+      },
+      "dev": {
+        "n": 44,
+        "accuracy": 90.9,
+        "answerable": {
+          "n": 32,
+          "retrievalHitAt5": 93.8,
+          "answerRate": 90.6,
+          "correct": 87.5,
+          "falseRefusal": 9.4
+        },
+        "unanswerable": {
+          "n": 12,
+          "refusalRate": 100,
+          "hallucination": 0
+        },
+        "wrongAnswerRate": 3.4,
+        "cost": {
+          "latencyP50": 2743,
+          "latencyP95": 3990,
+          "latencyMean": 2643,
+          "llmCallsPerQ": 0.82,
+          "judgeCallsPerQ": 10.3,
+          "llmInputCharsPerQ": 650
+        },
+        "droppedByRules": 2,
+        "droppedByJudge": 0
+      },
+      "test": {
+        "n": 30,
+        "accuracy": 66.7,
+        "answerable": {
+          "n": 22,
+          "retrievalHitAt5": 100,
+          "answerRate": 63.6,
+          "correct": 63.6,
+          "falseRefusal": 36.4
+        },
+        "unanswerable": {
+          "n": 8,
+          "refusalRate": 75,
+          "hallucination": 25
+        },
+        "wrongAnswerRate": 12.5,
+        "cost": {
+          "latencyP50": 2675,
+          "latencyP95": 3899,
+          "latencyMean": 2495,
+          "llmCallsPerQ": 0.9,
+          "judgeCallsPerQ": 9.9,
+          "llmInputCharsPerQ": 674
+        },
+        "droppedByRules": 1,
+        "droppedByJudge": 0
+      }
+    },
+    "S1": {
+      "name": "SAG2 多轮检索 + LLM + Jev 校验",
+      "all": {
+        "n": 74,
+        "accuracy": 83.8,
+        "answerable": {
+          "n": 54,
+          "retrievalHitAt5": 98.1,
+          "answerRate": 83.3,
+          "correct": 81.5,
+          "falseRefusal": 16.7
+        },
+        "unanswerable": {
+          "n": 20,
+          "refusalRate": 90,
+          "hallucination": 10
+        },
+        "wrongAnswerRate": 6.4,
+        "cost": {
+          "latencyP50": 3551,
+          "latencyP95": 4657,
+          "latencyMean": 3128,
+          "llmCallsPerQ": 0.84,
+          "judgeCallsPerQ": 12.7,
+          "llmInputCharsPerQ": 950
+        },
+        "droppedByRules": 1,
+        "droppedByJudge": 0
+      },
+      "dev": {
+        "n": 44,
+        "accuracy": 95.5,
+        "answerable": {
+          "n": 32,
+          "retrievalHitAt5": 100,
+          "answerRate": 96.9,
+          "correct": 93.8,
+          "falseRefusal": 3.1
+        },
+        "unanswerable": {
+          "n": 12,
+          "refusalRate": 100,
+          "hallucination": 0
+        },
+        "wrongAnswerRate": 3.2,
+        "cost": {
+          "latencyP50": 3672,
+          "latencyP95": 4759,
+          "latencyMean": 3147,
+          "llmCallsPerQ": 0.8,
+          "judgeCallsPerQ": 12.5,
+          "llmInputCharsPerQ": 885
+        },
+        "droppedByRules": 0,
+        "droppedByJudge": 0
+      },
+      "test": {
+        "n": 30,
+        "accuracy": 66.7,
+        "answerable": {
+          "n": 22,
+          "retrievalHitAt5": 95.5,
+          "answerRate": 63.6,
+          "correct": 63.6,
+          "falseRefusal": 36.4
+        },
+        "unanswerable": {
+          "n": 8,
+          "refusalRate": 75,
+          "hallucination": 25
+        },
+        "wrongAnswerRate": 12.5,
+        "cost": {
+          "latencyP50": 3298,
+          "latencyP95": 4618,
+          "latencyMean": 3100,
+          "llmCallsPerQ": 0.9,
+          "judgeCallsPerQ": 13.1,
+          "llmInputCharsPerQ": 1046
+        },
+        "droppedByRules": 1,
+        "droppedByJudge": 0
+      }
+    }
+  }
+}

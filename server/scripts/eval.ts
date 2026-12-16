@@ -42,7 +42,7 @@ for (const g of golden) {
     const exp = g.expected_docs ?? [];
     row.retrievalHit = retrievedDocs.some((d) => exp.includes(d));
     row.citationHit = r.citations.some((c) => exp.includes(c.docId));
-    row.keywordHit = (g.expected_keywords ?? []).every((k) => normalize(answerText).includes(normalize(k)));
+    row.keywordHit = (g.expected_keywords ?? []).every((k) => k.split("|").some((alt) => normalize(answerText).includes(normalize(alt))));
     row.correct = answered && row.citationHit && row.keywordHit;
   } else {
     row.correct = !answered;

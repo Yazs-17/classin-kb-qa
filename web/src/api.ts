@@ -27,7 +27,7 @@ export interface AskResult {
   sentences: { text: string; citationNs: number[] }[];
   citations: Citation[];
   related: Related[];
-  mode: "llm" | "extractive";
+  mode: "llm" | "extractive" | "judge";
   trace: { name: string; ms: number; detail: Record<string, unknown> }[];
   traceId: string;
 }

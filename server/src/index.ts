@@ -2,6 +2,7 @@ import { appendFileSync, existsSync, mkdirSync, readFileSync, statSync } from "n
 import { createServer, type IncomingMessage, type ServerResponse } from "node:http";
 import { extname, join, normalize as normPath, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
+import { loadJudge } from "./judge.ts";
 import { loadLlmConfig } from "./llm.ts";
 import { ask, loadPipelineConfig } from "./pipeline.ts";
 import { KnowledgeIndex } from "./retrieve.ts";
@@ -16,6 +17,7 @@ const CATEGORIES: Category[] = ["售前", "售后", "操作"];
 
 const llm = loadLlmConfig();
 const pipelineCfg = loadPipelineConfig();
+const judge = loadJudge();
 const index = new KnowledgeIndex(join(DATA, "kb"), join(DATA, ".cache/embeddings.json"), llm);
 
 mkdirSync(LOGS, { recursive: true });
@@ -98,6 +100,8 @@ async function handle(req: IncomingMessage, res: ServerResponse) {
     return send(res, 200, {
       mode: llm ? "llm" : "extractive",
       model: llm?.chatModel ?? null,
+      judge: judge?.name ?? null,
+      features: pipelineCfg.features,
       vector: index.vectorEnabled,
       docs: index.docs.length,
       chunks: index.chunks.length,
@@ -118,7 +122,7 @@ async function handle(req: IncomingMessage, res: ServerResponse) {
     const question = str(body.question, "question", 300);
     const category = body.category ? str(body.category, "category", 10) : null;
     if (category && !CATEGORIES.includes(category as Category)) throw new HttpError(400, "category 非法");
-    const result = await ask(index, llm, pipelineCfg, question, { category: category as Category | null });
+    const result = await ask(index, llm, pipelineCfg, question, { category: category as Category | null, judge });
     log("traces.jsonl", { traceId: result.traceId, question, category, status: result.status, mode: result.mode, refusalReason: result.refusalReason, trace: result.trace });
     return send(res, 200, result);
   }
@@ -169,5 +173,5 @@ const server = createServer((req, res) => {
 const stats = await index.build();
 server.listen(PORT, () => {
   console.log(`知识库问答服务已启动：http://localhost:${PORT}`);
-  console.log(`模式：${llm ? `LLM（${llm.chatModel}）` : "离线抽取（未配置 LLM_API_KEY）"}；向量检索：${stats.vector ? "开启" : "关闭"}；文档 ${stats.docs} 篇，chunk ${stats.chunks} 个`);
+  console.log(`模式：${llm ? `LLM（${llm.chatModel}）` : "离线抽取（未配置 LLM_API_KEY）"}；向量检索：${stats.vector ? "开启" : "关闭"}；判断模型：${judge?.name ?? "未配置"}；文档 ${stats.docs} 篇，chunk ${stats.chunks} 个`);
 });

@@ -1,22 +1,25 @@
 {
-  "name": "kb-qa",
-  "private": true,
-  "type": "module",
-  "description": "客服内部知识库问答：回答必带出处，查不到就说不知道",
-  "engines": {
-    "node": ">=23.6"
-  },
-  "scripts": {
-    "start": "node server/src/index.ts",
-    "dev:server": "node --watch server/src/index.ts",
-    "dev:web": "npm --prefix web run dev",
-    "build": "npm --prefix web install && npm --prefix web run build",
-    "eval": "node server/scripts/eval.ts",
-    "test": "node --test \"server/test/*.test.ts\"",
-    "typecheck": "tsc -p tsconfig.json && npm --prefix web run typecheck"
-  },
-  "devDependencies": {
-    "@types/node": "^26.6.12",
-    "typescript": "^7.0.2"
-  }
+	"name": "kb-qa",
+	"private": true,
+	"type": "module",
+	"description": "客服内部知识库问答：回答必带出处，查不到就说不知道",
+	"engines": {
+		"node": ">=23.6"
+	},
+	"scripts": {
+		"start": "node server/src/index.ts",
+		"dev:server": "node --watch server/src/index.ts",
+		"dev:web": "npm --prefix web run dev",
+		"build": "npm --prefix web install && npm --prefix web run build",
+		"eval": "node server/scripts/eval.ts",
+		"bench": "node server/scripts/bench.ts",
+		"annotate": "node server/scripts/annotate.ts",
+		"agreement": "node server/scripts/agreement.ts",
+		"test": "node --test \"server/test/*.test.ts\"",
+		"typecheck": "tsc -p tsconfig.json && npm --prefix web run typecheck"
+	},
+	"devDependencies": {
+		"@types/node": "^26.6.12",
+		"typescript": "^7.0.2"
+	}
 }

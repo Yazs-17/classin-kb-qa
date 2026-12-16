@@ -7,6 +7,8 @@ import { fileURLToPath } from "node:url";
 import type { LlmConfig } from "../src/llm.ts";
 import { ask, loadPipelineConfig, REFUSAL_TEXT } from "../src/pipeline.ts";
 import { KnowledgeIndex } from "../src/retrieve.ts";
+import type { Judge } from "../src/judge.ts";
+import { parseFeatures } from "../src/pipeline.ts";
 
 const KB = join(resolve(fileURLToPath(import.meta.url), "../../.."), "data/kb");
 const cfg = loadPipelineConfig({});
@@ -82,4 +84,41 @@ test("模型服务异常时降级为抽取模式，回答仍然带出处", async
   assert.ok(r.trace.some((s) => s.name === "generate.fallback"));
   assert.notEqual(r.status, "refused");
   assert.ok(r.citations.length > 0);
+});
+
+test("Jev 生成后校验：规则拦不住的语义反转句被删除，标记为部分回答", async () => {
+  reply = (prompt) => {
+    const id = prompt.match(/\[(S\d+)\] 来源：退款政策 > 个人版与专业版/)![1];
+    return chat({
+      status: "answered",
+      sentences: [
+        { text: "超过 7 天的订单按剩余天数比例退款，并扣除 10% 的手续费。", citations: [{ id, quote: "超过 7 天或累计上课时长超过 2 小时的订单，按剩余天数比例退款，并扣除 10% 的手续费" }] },
+        { text: "购买 7 天内可以申请全额退款，不受累计上课时长限制。", citations: [{ id, quote: "自购买之日起 7 天内，如果累计上课时长不超过 2 小时，可以申请全额退款" }] },
+      ],
+    });
+  };
+  const judge: Judge = {
+    name: "fake",
+    async systemOne(state, questions) {
+      const s = JSON.stringify(state);
+      const answers: Record<string, any> = {};
+      for (const [k, q] of Object.entries(questions)) {
+        answers[k] = q.type === "noul"
+          ? { p: 0.9 }
+          : s.includes("不受累计上课时长限制")
+            ? { choice: "contradicts", probs: { supports: 0.05, contradicts: 0.9, says_nothing: 0.05 }, confidence: 0.9 }
+            : { choice: "supports", probs: { supports: 0.9, contradicts: 0.05, says_nothing: 0.05 }, confidence: 0.9 };
+      }
+      return { answers, ms: 5 };
+    },
+  };
+  const idx = await newIndex(true);
+  const plain = await ask(idx, llm, cfg, "退款要扣手续费吗");
+  assert.equal(plain.sentences.length, 2, "规则校验放过了语义反转句");
+  const r = await ask(idx, llm, { ...cfg, features: parseFeatures("gen:llm,support") }, "退款要扣手续费吗", { judge });
+  assert.equal(r.status, "partial");
+  assert.equal(r.sentences.length, 1);
+  assert.match(r.sentences[0].text, /10%/);
+  assert.equal(r.citations.length, 1);
+  assert.deepEqual(r.sentences[0].citationNs, [1]);
 });
