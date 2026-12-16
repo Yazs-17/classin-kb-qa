@@ -15,6 +15,7 @@
 		"bench": "node server/scripts/bench.ts",
 		"annotate": "node server/scripts/annotate.ts",
 		"agreement": "node server/scripts/agreement.ts",
+		"spotcheck": "node server/scripts/spotcheck.ts",
 		"test": "node --test \"server/test/*.test.ts\"",
 		"typecheck": "tsc -p tsconfig.json && npm --prefix web run typecheck"
 	},
